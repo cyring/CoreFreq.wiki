@@ -1,10 +1,10 @@
-# Software architecture design
-## Per CPU
-* a Producer instance per CPU
-* a Consumer instance per CPU
-## Client/Server
-* a server daemon process
-* many client processes
+# Software architecture design  
+## Per CPU  
+* a Producer instance per CPU  
+* a Consumer instance per CPU  
+## Client/Server  
+* a server daemon process  
+* many client processes  
 
 ## Instructions
 * Producer  
@@ -20,8 +20,8 @@
 `Cycle_Timer()` function defined in intelfreq.c  
 
 * Priority  
-# kernel thread executes first,  
-# user-space thread executes next.  
+1. kernel thread executes first,  
+2. user-space thread executes next.  
 
 ## Data
 * Producer  
@@ -68,7 +68,7 @@ _temperature_
 *    synchronizes with the user-space thread.
 `BITSET(Core->Sync.V, 0)`
 
-4- user-space thread waits to start execution in `Core_Cycle()`
+4. user-space thread waits to start execution in `Core_Cycle()`
 *    sleeps and periodically watches for a kernel synchronization change.
 `while(!BITWISEAND(Core->Sync.V, 0x1))
 		usleep(Proc->msleep * 100)`
@@ -86,7 +86,7 @@ _temperature_
         `FLIP_FLOP{}` sub-structure of `CPU_STRUCT{}` defined in corefreq.h
 *    loops back to the waiting point
 
-5- server thread waits to start execution in `Proc_Cycle()`
+5. server thread waits to start execution in `Proc_Cycle()`
 *    sleeps until all room bits are cleared.
     `while(BITWISEAND(Shm->Proc.Room,roomSeed))
 		usleep(Shm->Proc.msleep * 100);`
@@ -96,7 +96,7 @@ _temperature_
 *    synchronize with the client processes.
 `BITSET(Shm->Proc.Sync, 0)`
 
-6- client process waits to start execution in corefreq-cli.c
+6. client process waits to start execution in corefreq-cli.c
 *    sleeps and periodically watches for a server synchronization change.
                `while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)
 			usleep(Shm->Proc.msleep * 100);
