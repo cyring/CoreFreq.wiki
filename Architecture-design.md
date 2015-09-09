@@ -2,7 +2,10 @@
 ## Per CPU
 * a Producer instance per CPU
 * a Consumer instance per CPU
-### Instructions
+### Client/Server
+* a server daemon process
+* many client processes
+## Instructions
 * Producer: one kernel thread bound to a CPU id.
 `Cycle_<ArchName>()` functions defined in intelfreq.c
 
