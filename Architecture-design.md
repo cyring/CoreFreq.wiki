@@ -22,7 +22,7 @@
 
 * Priority  
 1- kernel thread executes first,  
-  2- user-space thread executes next.  
+2- user-space thread executes next.  
 
 ## Data
 * Producer  
@@ -47,20 +47,20 @@
 `SHM_STRUCT{}` structure defined in corefreq.h  
 
 ## Algorithm:
-1. kernel thread waits for a completion synchronization in ``Cycle_<ArchName>()` functions.  
+1- kernel thread waits for a completion synchronization in `Cycle_<ArchName>()` functions.  
     `Cycle_<ArchName>() {    
         wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)
     }`
 
-2. timer wakes all kernel threads up through their private completion variable  
-`hrtimer_restart() {
-    /* for all CPU */
+2- timer wakes all kernel threads up through their private completion variable  
+    `hrtimer_restart() {
+        /* for all CPU */
         complete(&KPrivate->Join[cpu]->Elapsed)
-    /* then rearm the timer for a future interruption */
+        /* then rearm the timer for a future interruption */
         hrtimer_forward()
-}`
+    }`
 
-3. each kernel thread reads some Core data, such as:  
+3- each kernel thread reads some Core data, such as:  
 _counters state._  
 `Counters_<ArchName>()`  
 _temperature_  
@@ -72,16 +72,16 @@ _temperature_
 
 4. each server thread waits to start execution in `Core_Cycle()`  
 *    sleeps and periodically watches for a kernel synchronization change.  
-`while(!BITWISEAND(Core->Sync.V, 0x1))
-		usleep(Proc->msleep * 100)`  
+    `while(!BITWISEAND(Core->Sync.V, 0x1))
+	usleep(Proc->msleep * 100)`  
 *    resets the kernel synchronization variable.  
         `BITCLR(Core->Sync.V, 0)`  
 *    checks if the server thread associated room bit is set  
---->        if yes, selects an alternated flip-flop data memory.  
+---> if yes then selects an alternated flip-flop data memory.  
         `Cpu->Toggle =! Cpu->Toggle`  
--                then clear the room bit.  
+     then clear the room bit.  
         `BITCLR(Proc->Room, cpu)`  
---->        if no, keeps the current flip-flop data memory.  
+---> if no, so keeps the current flip-flop data memory.  
 *    computes some CPU ratios from the public kernel thread data structure.  
         `CORE{}`  
 *    fills the selected flip-flop data structure with the computed ratios.  
@@ -96,11 +96,13 @@ _temperature_
 *    sets all room bits to one.  
 *    computes the average ratios.  
 *    synchronize with the client processes.  
-`BITSET(Shm->Proc.Sync, 0)`  
+    `BITSET(Shm->Proc.Sync, 0)`  
+*    loops back to the waiting point.  
 
 6. client process waits to start execution in corefreq-cli.c  
 *    sleeps and periodically watches for a server synchronization change.  
-               `while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)
-			usleep(Shm->Proc.msleep * 100);
-		BITCLR(Shm->Proc.Sync, 0);`  
+	`while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)
+		usleep(Shm->Proc.msleep * 100);
+	BITCLR(Shm->Proc.Sync, 0);`  
 *    displays per CPU ratios and Processor average ratios  
+*    loops back to the waiting point.  
