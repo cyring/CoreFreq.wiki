@@ -2,62 +2,51 @@
 ## Per CPU
 * a Producer instance per CPU
 * a Consumer instance per CPU
-### Client/Server
+## Client/Server
 * a server daemon process
 * many client processes
 
 ## Instructions
-* Producer
- one kernel thread bound to a CPU id.
-
+* Producer  
+ one kernel thread bound to a CPU id.  
 `Cycle_<ArchName>()` functions defined in intelfreq.c
 
-* Consumer
- one user-space thread bound to the same CPU id.
+* Consumer  
+ one user-space thread bound to the same CPU id.  
+`Core_Cycle()` function defined in intelfreq.c  
 
-`Core_Cycle()` function defined in intelfreq.c
+* Time division  
+ a single timer which periodically notifies kernel threads to start execution.  
+`Cycle_Timer()` function defined in intelfreq.c  
 
-* Time division
- a single timer which periodically notifies kernel threads to start execution.
-
-`Cycle_Timer()` function defined in intelfreq.c
-
-* Priority:
- kernel thread executes first,
- user-space thread executes next.
+* Priority  
+# kernel thread executes first,  
+# user-space thread executes next.  
 
 ## Data
-* Producer:
-- a private data allocated memory per kernel thread.
+* Producer  
+  a private data allocated memory per kernel thread.  
+`KPRIVATE{}` structure defined in intelfreq.h  
 
-`KPRIVATE{}` structure defined in intelfreq.h
+  a public data allocated memory per kernel thread, shared between the kernel process and the user-space process.  
+`KPUBLIC{}` structure defined in intelfreq.h  
 
-- a public data allocated memory per kernel thread, shared between the kernel process and the user-space process.
+  a global data allocated memory shared between the kernel process and the user-space process.  
+`PROC{}` structure defined in intelapi.h  
 
-`KPUBLIC{}` structure defined in intelfreq.h
+* Consumer  
+  a public data allocated memory per user-space thread.  
+`CPU_STRUCT{}` structure defined in corefreq.h  
 
-- a global data allocated memory shared between the kernel process and the user-space process.
-
-`PROC{}` structure defined in intelapi.h
-
-* Consumer
-- a public data allocated memory per user-space thread.
-
-`CPU_STRUCT{}` structure defined in corefreq.h
-
-- a global data allocated memory shared between all user-space processes.
-
-`PROC_STRUCT{}` structure defined in corefreq.h
+  a global data allocated memory shared between all user-space processes.  
+`PROC_STRUCT{}` structure defined in corefreq.h  
 
 * Server & Clients
-- a data memory space shared between the server and the client processes.
-
-`SHM_STRUCT{}` structure defined in corefreq.h
-
+  a data memory space shared between the server and the client processes.  
+`SHM_STRUCT{}` structure defined in corefreq.h  
 
 ## Algorithm:
 1. kernel thread waits for a completion synchronization in `` functions
-
 `Cycle_<ArchName>() {
     wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)
 }`
