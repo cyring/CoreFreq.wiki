@@ -21,8 +21,8 @@
 `Cycle_Timer()` function defined in intelfreq.c  
 
 * Priority  
-  1. kernel thread executes first,  
-  2. user-space thread executes next.  
+1- kernel thread executes first,  
+  2- user-space thread executes next.  
 
 ## Data
 * Producer  
@@ -48,7 +48,7 @@
 
 ## Algorithm:
 1. kernel thread waits for a completion synchronization in ``Cycle_<ArchName>()` functions.  
-    `Cycle_<ArchName>() {
+    `Cycle_<ArchName>() {    
         wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)
     }`
 
