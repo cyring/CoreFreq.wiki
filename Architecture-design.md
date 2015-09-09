@@ -21,8 +21,8 @@
 `Cycle_Timer()` function defined in intelfreq.c  
 
 * Priority  
-1. kernel thread executes first,  
-2. user-space thread executes next.  
+    1. kernel thread executes first,  
+    2. user-space thread executes next.  
 
 ## Data
 * Producer  
