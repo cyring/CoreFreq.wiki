@@ -73,7 +73,7 @@ _temperature_ `Core_Thermal()`
 *    synchronizes with the user-space thread.  
 `BITSET(Core->Sync.V, 0)`  
 
-4. Each server thread:
+4. Each server thread:  
 *    waits to start execution in `Core_Cycle()`  
 *    sleeps and periodically watches for a kernel synchronization change.  
     while(!BITWISEAND(Core->Sync.V, 0x1))
@@ -92,7 +92,7 @@ _temperature_ `Core_Thermal()`
         `FLIP_FLOP{}` sub-structure of `CPU_STRUCT{}` defined in [corefreq.h](https://github.com/cyring/CoreFreq/blob/master/corefreq.h)  
 *    loops back to the waiting point.  
 
-5. Aggregation Server thread:
+5. Aggregation Server thread:  
 *    waits to start execution in `Proc_Cycle()`  
 *    sleeps until all room bits are cleared.
     while(BITWISEAND(Shm->Proc.Room,roomSeed))
@@ -104,7 +104,7 @@ _temperature_ `Core_Thermal()`
     `BITSET(Shm->Proc.Sync, 0)`  
 *    loops back to the waiting point.  
 
-6. Client process:
+6. Client process:  
 *    waits to start execution in [corefreq-cli.c](https://github.com/cyring/CoreFreq/blob/master/corefreq-cli.c)  
 *    sleeps and periodically watches for a server synchronization change.  
 	while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)
