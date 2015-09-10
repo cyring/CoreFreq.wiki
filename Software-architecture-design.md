@@ -71,7 +71,7 @@ _temperature_ `Core_Thermal()`
 *    updates the public kernel data structure.  
 `CORE{}` structure defined in intelapi.h  
 *    synchronizes with the user-space thread.  
-`BITSET(Core->Sync.V, 0)`  
+`BITSET(Core->Sync.V, 0)`
 
 4. Each server thread:  
 *    waits to start execution in `Core_Cycle()`  
