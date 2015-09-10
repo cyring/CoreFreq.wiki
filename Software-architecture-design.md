@@ -1,23 +1,23 @@
-# Software architecture design  
+# Architecture  
 ## Producer / Consumer 
-* a Producer instance per CPU  
-* a Consumer instance per CPU  
+* One Producer instance per CPU  
+* One Consumer instance per CPU  
 
 ## Client / Server  
-* a server daemon process  
-* many client processes  
+* One server daemon process  
+* Many client processes  
 
 ## Instructions
 * Producer  
- one kernel thread bound to a CPU id.  
-`Cycle_<ArchName>()` functions defined in intelfreq.c
+ One kernel thread bound to a CPU id.  
+`Cycle_<ArchName>()` functions defined in [intelfreq.c](github.com/cyring/CoreFreq/blob/master/corefreqd.c)
 
 * Consumer  
- one user-space thread bound to the _same_ CPU id.  
+ One user-space thread bound to the _same_ CPU id.  
 `Core_Cycle()` function defined in intelfreq.c  
 
 * Time division  
- a single timer which periodically notifies the kernel threads to start execution.  
+ A single timer which periodically notifies the kernel threads to start execution.  
 `Cycle_Timer()` function defined in intelfreq.c  
 
 * Priority  
@@ -26,31 +26,33 @@
 
 ## Data
 * Producer  
-  a private data allocated memory per kernel thread.  
+  One private data allocated memory per kernel thread.  
 `KPRIVATE{}` structure defined in intelfreq.h  
 
-  a public data allocated memory per kernel thread, shared between the kernel thread and the server thread.  
+  One public data allocated memory per kernel thread, shared between the kernel thread and the server thread.  
 `KPUBLIC{}` structure defined in intelfreq.h  
 
-  a global data allocated memory shared between the kernel process and the server process.  
+  A global data allocated memory shared between the kernel process and the server process.  
 `PROC{}` structure defined in intelapi.h  
 
 * Consumer  
-  a public data allocated memory per server thread shared with the client processes.  
+  One public data allocated memory per server thread shared with the client processes.  
 `CPU_STRUCT{}` structure defined in corefreq.h  
 
-  a global data allocated memory shared between the server and the client processes.  
+  A global data allocated memory shared between the server and the client processes.  
 `PROC_STRUCT{}` structure defined in corefreq.h  
 
 * Server & Clients
-  a data memory space of shared pointers between the server and the client processes.  
+  A data memory space of shared pointers between the server and the client processes.  
 `SHM_STRUCT{}` structure defined in corefreq.h  
 
 ## Algorithm:
-1- kernel thread waits for a completion synchronization in `Cycle_<ArchName>()` functions.  
-    `Cycle_<ArchName>() {    
+1- Kernel thread waits for a completion synchronization in `Cycle_<ArchName>()` functions.  
+`
+    Cycle_<ArchName>() {    
         wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)
-    }`
+    }
+`
 
 2- timer wakes all kernel threads up through their private completion variable  
     `hrtimer_restart() {
