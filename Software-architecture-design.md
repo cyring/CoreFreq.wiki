@@ -49,9 +49,9 @@
 ## Algorithm:
 1- Kernel thread waits for a completion synchronization in `Cycle_<ArchName>()` functions.  
 
-`    Cycle_<ArchName>() {    `
-        `wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)`
-    `}`
+    Cycle_<ArchName>() {    
+        wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)
+    }
 
 
 2- timer wakes all kernel threads up through their private completion variable  
