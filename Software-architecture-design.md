@@ -10,7 +10,7 @@
 ## Instructions
 * Producer  
  One kernel thread bound to a CPU id.  
-`Cycle_<ArchName>()` functions defined in [intelfreq.c](github.com/cyring/CoreFreq/blob/master/corefreqd.c)
+`Cycle_<ArchName>()` functions defined in [intelfreq.c](https://github.com/cyring/CoreFreq/blob/master/corefreqd.c)
 
 * Consumer  
  One user-space thread bound to the _same_ CPU id.  
@@ -48,11 +48,11 @@
 
 ## Algorithm:
 1- Kernel thread waits for a completion synchronization in `Cycle_<ArchName>()` functions.  
-`
-    Cycle_<ArchName>() {    
-        wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)
-    }
-`
+
+`    Cycle_<ArchName>() {    `
+        `wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)`
+    `}`
+
 
 2- timer wakes all kernel threads up through their private completion variable  
     `hrtimer_restart() {
