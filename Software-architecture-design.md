@@ -10,7 +10,7 @@
 ## Instructions
 * Producer  
  One kernel thread bound to a CPU id.  
-```C Cycle_<ArchName>()``` functions defined in [intelfreq.c](https://github.com/cyring/CoreFreq/blob/master/intelfreq.c)
+```Cycle_<ArchName>()``` functions defined in [intelfreq.c](https://github.com/cyring/CoreFreq/blob/master/intelfreq.c)
 
 * Consumer  
  One user-space thread bound to the _same_ CPU id.  
