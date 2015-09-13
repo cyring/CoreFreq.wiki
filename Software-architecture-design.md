@@ -76,13 +76,10 @@ _temperature_ `Core_Thermal()`
 4- Each server thread:  
 *    waits to start execution in `Core_Cycle()`  
 *    sleeps and periodically watches for a kernel synchronization change.  
-
-`    while(!BITWISEAND(Core->Sync.V, 0x1))`  
-`        usleep(Proc->msleep * 100)`
-
+`	while(!BITWISEAND(Core->Sync.V, 0x1))`  
+`		usleep(Proc->msleep * 100)`  
 *    resets the kernel synchronization variable.  
         `BITCLR(Core->Sync.V, 0)`  
-
 *    checks if its associated room bit is raised  
    ---> if true then selects an alternated flip-flop data memory.  
         `Cpu->Toggle =! Cpu->Toggle`  
@@ -113,8 +110,10 @@ _temperature_ `Core_Thermal()`
 6- Client process:  
 *    waits to start execution in [corefreq-cli.c](https://github.com/cyring/CoreFreq/blob/master/corefreq-cli.c)  
 *    sleeps and periodically watches for a server synchronization change.  
-`        while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)`  
-`            usleep(Shm->Proc.msleep * 100);`  
-`        BITCLR(Shm->Proc.Sync, 0);`  
+
+`	while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)`  
+`		usleep(Shm->Proc.msleep * 100);`  
+`	BITCLR(Shm->Proc.Sync, 0);`  
+
 *    displays CPU ratios and Processor average ratios  
 *    loops back to the waiting point.  
