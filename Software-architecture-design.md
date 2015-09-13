@@ -77,8 +77,8 @@ _temperature_ `Core_Thermal()`
 *    waits to start execution in `Core_Cycle()`  
 *    sleeps and periodically watches for a kernel synchronization change.  
 
-`    while(!BITWISEAND(Core->Sync.V, 0x1))`    
-        `usleep(Proc->msleep * 100)`
+`    while(!BITWISEAND(Core->Sync.V, 0x1))
+        usleep(Proc->msleep * 100)`
 
 *    resets the kernel synchronization variable.  
         `BITCLR(Core->Sync.V, 0)`  
