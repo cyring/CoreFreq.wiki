@@ -10,7 +10,10 @@
 ## Instructions
 * Producer  
  One kernel thread bound to a CPU id.  
-`Cycle_<ArchName>()` functions defined in [intelfreq.c](https://github.com/cyring/CoreFreq/blob/master/intelfreq.c)
+```C
+Cycle_<ArchName>()
+``` 
+See functions defined in [intelfreq.c](https://github.com/cyring/CoreFreq/blob/master/intelfreq.c)
 
 * Consumer  
  One user-space thread bound to the _same_ CPU id.  
@@ -48,22 +51,20 @@
 
 ## Algorithm:
 1- Kernel thread waits for a completion synchronization in `Cycle_<ArchName>()` functions.  
-
+```C
     Cycle_<ArchName>() {    
-        wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed)
+        wait_for_completion_timeout(&KPrivate->Join[cpu]->Elapsed);
     }
-
-
+```
 2- Timer wakes all kernel threads up through their private completion variable  
-
+```C
     hrtimer_restart() {
         /* for all CPU */
-        complete(&KPrivate->Join[cpu]->Elapsed)
+        complete(&KPrivate->Join[cpu]->Elapsed);
         /* then rearm the timer for a future interruption */
-        hrtimer_forward()
+        hrtimer_forward();
     }
-
-
+```
 3- Each kernel thread:  
 *    reads some Core data, such as:  
 _counters state._ `Counters_<ArchName>()`  
@@ -100,8 +101,10 @@ _temperature_ `Core_Thermal()`
 5- Aggregation Server thread:  
 *    waits to start execution in `Proc_Cycle()`  
 *    sleeps until all room bits are cleared.  
-`	while(BITWISEAND(Shm->Proc.Room,roomSeed))`  
-`		usleep(Shm->Proc.msleep * 100);`  
+```C
+	while(BITWISEAND(Shm->Proc.Room,roomSeed))
+		usleep(Shm->Proc.msleep * 100);
+```
 *    sums the ratios from each CPU alternate flip-flop data structure.  
 *    sets all room bits to one.  
 *    computes the average ratios.  
@@ -113,9 +116,10 @@ _temperature_ `Core_Thermal()`
 *    waits to start execution in [corefreq-cli.c](https://github.com/cyring/CoreFreq/blob/master/corefreq-cli.c)  
 *    sleeps and periodically watches for a server synchronization change.  
 
-`	while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)`  
-`		usleep(Shm->Proc.msleep * 100);`  
-`	BITCLR(Shm->Proc.Sync, 0);`  
-
+```C
+	while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)
+		usleep(Shm->Proc.msleep * 100);
+	BITCLR(Shm->Proc.Sync, 0);
+```
 *    displays CPU ratios and Processor average ratios  
 *    loops back to the waiting point.  
