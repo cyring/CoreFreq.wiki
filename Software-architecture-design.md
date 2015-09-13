@@ -77,8 +77,8 @@ _temperature_ `Core_Thermal()`
 *    waits to start execution in `Core_Cycle()`  
 *    sleeps and periodically watches for a kernel synchronization change.  
 
-`    while(!BITWISEAND(Core->Sync.V, 0x1))
-        usleep(Proc->msleep * 100)`
+`    while(!BITWISEAND(Core->Sync.V, 0x1))`  
+`        usleep(Proc->msleep * 100)`
 
 *    resets the kernel synchronization variable.  
         `BITCLR(Core->Sync.V, 0)`  
@@ -102,7 +102,7 @@ _temperature_ `Core_Thermal()`
 *    waits to start execution in `Proc_Cycle()`  
 *    sleeps until all room bits are cleared.  
 `	while(BITWISEAND(Shm->Proc.Room,roomSeed))`  
-		`usleep(Shm->Proc.msleep * 100);`  
+`		usleep(Shm->Proc.msleep * 100);`  
 *    sums the ratios from each CPU alternate flip-flop data structure.  
 *    sets all room bits to one.  
 *    computes the average ratios.  
@@ -113,8 +113,8 @@ _temperature_ `Core_Thermal()`
 6- Client process:  
 *    waits to start execution in [corefreq-cli.c](https://github.com/cyring/CoreFreq/blob/master/corefreq-cli.c)  
 *    sleeps and periodically watches for a server synchronization change.  
-`	while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)`  
-		`usleep(Shm->Proc.msleep * 100);`  
-	`BITCLR(Shm->Proc.Sync, 0);`  
+`        while(!BITWISEAND(Shm->Proc.Sync, 0x1) && !Shutdown)`  
+`            usleep(Shm->Proc.msleep * 100);`  
+`        BITCLR(Shm->Proc.Sync, 0);`  
 *    displays CPU ratios and Processor average ratios  
 *    loops back to the waiting point.  
