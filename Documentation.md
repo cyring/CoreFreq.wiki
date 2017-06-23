@@ -1,0 +1,1 @@
+https://mailbigfiles.fr.world.socgen/mc5pm5/ed4df/f22538eb/Intel-Skylake-SP-Transition.pdf
