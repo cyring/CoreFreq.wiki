@@ -1,11 +1,21 @@
 # Online
 ## Intel® 64 and IA-32 Architectures Software Developer Manuals
 * Intel® 64 and IA-32 architectures software developer's manuals (SDM) [repository](https://software.intel.com/en-us/articles/intel-sdm)
+### Processor
   * Intel® Core™ i7-800 and i5-700 Desktop Processor Series Datasheet – Volume 2
-  * Intel® 965 Express Chipset Family Memory Technology and Configuration Guide
+  * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop Processor Series Datasheet, Volume 2
+  * Desktop 4th Generation Intel® Core™ Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family Datasheet – Volume 2 of 2
   * Desktop 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
-  * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volume 2 of 2
+  * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
+  * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
+### Chipset
+  * Intel® 965 Express Chipset Family Datasheet
+  * Intel® 965 Express Chipset Family Memory Technology and Configuration Guide
+  * Intel® 3 Series Express Chipset Family Datasheet
+  * Intel® 6 Series Chipset and Intel® C200 Series Chipset Datasheet
+  * Intel® 8 Series/C220 Series Chipset Family Platform Controller Hub (PCH) Datasheet
+  * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
 ## AMD Developer Guides, Manuals & ISA Documents
 * AMD BIOS and Kernel Developer’s Guide (BKDG) [repository](http://developer.amd.com/resources/developer-guides-manuals)
 # Specification
