@@ -39,4 +39,5 @@
 ## Open Software
 * The Linux Kernel Module Programming [Guide](http://blog.cyring.free.fr/images/Documentation/lkmpg.pdf)
 ## GitHub
-* [0xAX / linux-insides](https://github.com/0xAX/linux-insides)
+* CyrIng / [XFreq](https://github.com/cyring/xfreq)
+* 0xAX / [linux-insides](https://github.com/0xAX/linux-insides)
