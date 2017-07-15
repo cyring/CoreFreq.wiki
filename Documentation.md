@@ -1,6 +1,11 @@
 # Online
 ## Intel® 64 and IA-32 Architectures Software Developer Manuals
 * Intel® 64 and IA-32 architectures software developer's manuals (SDM) [repository](https://software.intel.com/en-us/articles/intel-sdm)
+  * Intel® Core™ i7-800 and i5-700 Desktop Processor Series Datasheet – Volume 2
+  * Intel® 965 Express Chipset Family Memory Technology and Configuration Guide
+  * Desktop 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
+  * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
+  * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volume 2 of 2
 ## AMD Developer Guides, Manuals & ISA Documents
 * AMD BIOS and Kernel Developer’s Guide (BKDG) [repository](http://developer.amd.com/resources/developer-guides-manuals)
 # Specification
@@ -13,7 +18,10 @@
 # Technical Note
 * Micron [DDR3 Power-Up, Initialization, and Reset](http://blog.cyring.free.fr/images/Documentation/DDR3%20Power-Up%20Initialization%20and%20Reset.pdf)
 * Micron [DDR2 Offers New Features/Functionality](http://blog.cyring.free.fr/images/Documentation/TN-47-02%20DDR2.pdf)
-# Shopping
+# Linux
 * [Understanding the Linux Kernel](https://lire.amazon.fr/kp/embed?asin=B0043D2E54&preview=newtab&linkCode=kpe&ref_=cm_sw_r_kb_dp_lBGAzbD9RRQ4Y), Third Edition
-# Open Software
+* [Linux Device Drivers](https://lwn.net/Kernel/LDD3/), Third Edition
+## Open Software
 * The Linux Kernel Module Programming [Guide](http://blog.cyring.free.fr/images/Documentation/lkmpg.pdf)
+## GitHub
+* [0xAX / linux-insides](https://github.com/0xAX/linux-insides)
