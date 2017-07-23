@@ -30,6 +30,7 @@
 # White Paper
 * Intel® [Turbo Boost Technology](http://blog.cyring.free.fr/images/Documentation/Intel%20TurboBoostWhitePaper.pdf) in Intel® Core™ Microarchitecture (Nehalem) Based Processors
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
+* The Architecture of the Nehalem Processor and Nehalem-EP SMP Platforms
 # Technical Note
 * Micron [DDR3 Power-Up, Initialization, and Reset](http://blog.cyring.free.fr/images/Documentation/DDR3%20Power-Up%20Initialization%20and%20Reset.pdf)
 * Micron [DDR2 Offers New Features/Functionality](http://blog.cyring.free.fr/images/Documentation/TN-47-02%20DDR2.pdf)
