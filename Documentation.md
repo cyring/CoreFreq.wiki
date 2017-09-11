@@ -4,15 +4,18 @@
 ### Processor
   * Intel® Core™ i7-800 and i5-700 Desktop Processor Series Datasheet – Volume 2
   * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop Processor Series Datasheet, Volume 2
+  * 2nd Generation Intel® Core™ Processor Family Desktop, Intel® Pentium® Processor Family Desktop, and Intel® Celeron® Processor Family Desktop Datasheet, Volume 1
   * Desktop 4th Generation Intel® Core™ Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family Datasheet – Volume 2 of 2
   * Desktop 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
   * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volume 2 of 2
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
+  * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
 ### Chipset
   * Intel® 965 Express Chipset Family Datasheet
   * Intel® 965 Express Chipset Family Memory Technology and Configuration Guide
   * Mobile Intel 965 Chipset Family Datasheet
+  * Intel® X58 Express Chipset Datasheet
   * Intel® 3 Series Express Chipset Family Datasheet
   * Intel® 6 Series Chipset and Intel® C200 Series Chipset Datasheet
   * Intel® 8 Series/C220 Series Chipset Family Platform Controller Hub (PCH) Datasheet
@@ -27,6 +30,7 @@
 * Intel® 64 Architecture [x2APIC Specification](http://blog.cyring.free.fr/images/Documentation/Intel%2064-architecture-x2apic-specification.pdf)
 * Intel® 64 and IA-32 Architectures Software Developer’s Manual : [System Programming Guide](http://blog.cyring.free.fr/images/Documentation/Intel%20Sytem%20Programming%20Guide%20-%20253669-047US.pdf)
 * [Performance Analysis Guide](http://blog.cyring.free.fr/images/Documentation/performance_analysis_guide.pdf) for Intel® Core™ i7 Processor and Intel® Xeon™ 5500 processors
+* Advanced Configuration and Power Interface (ACPI) Specification
 # White Paper
 * Intel® [Turbo Boost Technology](http://blog.cyring.free.fr/images/Documentation/Intel%20TurboBoostWhitePaper.pdf) in Intel® Core™ Microarchitecture (Nehalem) Based Processors
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
