@@ -10,7 +10,7 @@ In [watchdog_hld.c](http://lxr.free-electrons.com/source/kernel/watchdog_hld.c#L
 - pmu_intel  
 In [pmu_intel.c](http://lxr.free-electrons.com/source/arch/x86/kvm/pmu_intel.c#L38)  
 `static void reprogram_fixed_counters(struct kvm_pmu *pmu, u64 data)`  
-In [core.c](http://lxr.free-electrons.com/source/arch/x86/events/intel/core.c#L1796)  
+In [core.c](http://lxr.free-electrons.com/source/arch/x86/events/intel/core.c#L1931)  
 `static void intel_pmu_nhm_workaround(void)`  
 
 _CoreFreq_ does not run well with the followings:  
