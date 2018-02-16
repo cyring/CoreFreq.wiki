@@ -5,5 +5,3 @@ Download the CoreFreq Live CD (702 MB) from this [primary](http://blog.cyring.fr
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step4.png "Compile")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step4bis.png "Update")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step5.png "CoreFreq")
-
-Version [**1.19.7**]
