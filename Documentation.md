@@ -33,9 +33,11 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * BIOS and Kernel Developer's Guide for AMD NPT Family 0Fh Processors
   * AMD64 Architecture Programmer’s Manual Volume 2: System Programming
   * AMD64 Architecture Programmer’s Manual Volume 3: General-Purpose and System Instructions
+  * Processor Programming Reference (PPR) for AMD Family 17h Model 01h, Revision B1 Processors
 # Specification
 * Intel® 64 Architecture [x2APIC Specification](http://blog.cyring.free.fr/images/Documentation/Intel%2064-architecture-x2apic-specification.pdf)
 * Intel® Microarchitecture Codename Nehalem Performance Monitoring Unit Programming Guide (Nehalem Core PMU)
+* Intel® 64 and IA32 Architectures Performance Monitoring Events Revision 1.0
 * Intel® 64 and IA-32 Architectures Software Developer’s Manual : [System Programming Guide](http://blog.cyring.free.fr/images/Documentation/Intel%20Sytem%20Programming%20Guide%20-%20253669-047US.pdf)
 * [Performance Analysis Guide](http://blog.cyring.free.fr/images/Documentation/performance_analysis_guide.pdf) for Intel® Core™ i7 Processor and Intel® Xeon™ 5500 processors
 * Advanced Configuration and Power Interface (ACPI) Specification
