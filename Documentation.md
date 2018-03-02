@@ -4,13 +4,20 @@
 ### Processor
   * Intel® Core™ i7-800 and i5-700 Desktop Processor Series Datasheet – Volume 2
   * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop Processor Series Datasheet, Volume 2
-  * 2nd Generation Intel® Core™ Processor Family Desktop, Intel® Pentium® Processor Family Desktop, and Intel® Celeron® Processor Family Desktop Datasheet, Volume 1
+  * Intel® Core™ i5-600, i3-500 Desktop Processor Series and Intel® Pentium® Desktop Processor 6000 Series Datasheet – Volume 2
+  * 2nd Generation Intel® Core™ Processor Family Desktop, Intel® Pentium® Processor Family Desktop, and Intel® Celeron® Processor Family Desktop Datasheet, Volumes 1 and 2
+  * Desktop 3rd Generation Intel® CoreTM Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family - Volumes 1 and 2
+  * Mobile 3rd Generation Intel® CoreTM Processor Family, Mobile Intel® Pentium® Processor Family, and
+Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
+  * Mobile 3rd Generation Intel® CoreTM Processor Family Specification Update
   * Desktop 4th Generation Intel® Core™ Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family Datasheet – Volume 2 of 2
   * Desktop 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
-  * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volume 2 of 2
+  * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volumes 1 and 2
+  * 7th Generation Intel® Processor Families for S Platforms Datasheet, Volume 2 of 2
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
+  * Intel® Pentium® Processor N3500-series, J2850, J2900, and Intel® Celeron® Processor N2900-series, N2800-series, J1800-series, J1900, J1750 Datasheet
 ### Chipset
   * Intel® 965 Express Chipset Family Datasheet
   * Intel® 965 Express Chipset Family Memory Technology and Configuration Guide
@@ -28,6 +35,7 @@
   * AMD64 Architecture Programmer’s Manual Volume 3: General-Purpose and System Instructions
 # Specification
 * Intel® 64 Architecture [x2APIC Specification](http://blog.cyring.free.fr/images/Documentation/Intel%2064-architecture-x2apic-specification.pdf)
+* Intel® Microarchitecture Codename Nehalem Performance Monitoring Unit Programming Guide (Nehalem Core PMU)
 * Intel® 64 and IA-32 Architectures Software Developer’s Manual : [System Programming Guide](http://blog.cyring.free.fr/images/Documentation/Intel%20Sytem%20Programming%20Guide%20-%20253669-047US.pdf)
 * [Performance Analysis Guide](http://blog.cyring.free.fr/images/Documentation/performance_analysis_guide.pdf) for Intel® Core™ i7 Processor and Intel® Xeon™ 5500 processors
 * Advanced Configuration and Power Interface (ACPI) Specification
