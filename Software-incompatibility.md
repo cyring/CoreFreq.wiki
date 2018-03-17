@@ -17,6 +17,13 @@ _CoreFreq_ does not run well with the followings:
 
 - Kernel Crash Dump  
   Using kernel 3.10 , issues happen in kmem_cache_alloc() and kmem_cache_destroy() functions  
+```
+# edit /etc/default/grub and append the following arguments to GRUB_CMDLINE_LINUX
+GRUB_CMDLINE_LINUX="nmi_watchdog=0 crashkernel=0"
+# update Grub configuration and reboot
+grub2-mkconfig -o /boot/grub2/grub.cfg
+shutdown -r now
+```
 
 - qemu-system-x86_64  
   when running qemu with argument -cpu <model> , QEMU takes the leadership on the PMC counters;
