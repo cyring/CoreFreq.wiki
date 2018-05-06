@@ -19,6 +19,8 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
   * Intel® Pentium® Processor N3500-series, J2850, J2900, and Intel® Celeron® Processor N2900-series, N2800-series, J1800-series, J1900, J1750 Datasheet
 ### Chipset
+  * Mobile Intel® 945 Express Chipset Family Datasheet
+  * Intel® 955X Express Chipset Datasheet
   * Intel® 965 Express Chipset Family Datasheet
   * Intel® 965 Express Chipset Family Memory Technology and Configuration Guide
   * Mobile Intel 965 Chipset Family Datasheet
