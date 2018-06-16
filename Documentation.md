@@ -12,6 +12,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Mobile 3rd Generation Intel® CoreTM Processor Family Specification Update
   * Desktop 4th Generation Intel® Core™ Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family Datasheet – Volume 2 of 2
   * Desktop 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
+  * Mobile 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
   * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volumes 1 and 2
   * 6th Generation Intel® Processor Datasheet for U/Y-Platforms Datasheet – Volume 2 of 2
   * 7th Generation Intel® Processor Families for S Platforms Datasheet, Volume 2 of 2
