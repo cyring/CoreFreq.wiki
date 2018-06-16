@@ -13,7 +13,10 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Desktop 4th Generation Intel® Core™ Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family Datasheet – Volume 2 of 2
   * Desktop 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
   * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volumes 1 and 2
+  * 6th Generation Intel® Processor Datasheet for U/Y-Platforms Datasheet – Volume 2 of 2
   * 7th Generation Intel® Processor Families for S Platforms Datasheet, Volume 2 of 2
+  * 7th Generation Intel® Processor Families for H Platforms Datasheet, Volume 2 of 2
+  * 7th Gen (U/Y) and 8th Gen (U Quad-Core) Intel® Processor Families Datasheet, Vol. 2
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
