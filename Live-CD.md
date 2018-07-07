@@ -1,4 +1,4 @@
-Download the CoreFreq Live CD (640 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
+Download the CoreFreq Live CD (673 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step1.png "SysLinux")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step2.png "Boot Linux")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step3.png "Systemd")
