@@ -3,7 +3,8 @@
 * Intel® 64 and IA-32 architectures software developer's manuals (SDM) [repository](https://software.intel.com/en-us/articles/intel-sdm)
 ### Processor
   * Intel® Core™ i7-800 and i5-700 Desktop Processor Series Datasheet – Volume 2
-  * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop Processor Series Datasheet, Volume 2
+  * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop
+Processor Series on 32-nm Process Datasheet, Volume 2
   * Intel® Core™ i5-600, i3-500 Desktop Processor Series and Intel® Pentium® Desktop Processor 6000 Series Datasheet – Volume 2
   * 2nd Generation Intel® Core™ Processor Family Desktop, Intel® Pentium® Processor Family Desktop, and Intel® Celeron® Processor Family Desktop Datasheet, Volumes 1 and 2
   * Desktop 3rd Generation Intel® CoreTM Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family - Volumes 1 and 2
