@@ -1,8 +1,8 @@
 Download the CoreFreq Live CD (698 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
 Next [blank](https://wiki.archlinux.org/index.php/Optical_disc_drive#Erasing_CD-RW_and_DVD-RW) a CD and [burn](https://wiki.archlinux.org/index.php/Optical_disc_drive#Burning_an_ISO_image_to_CD.2C_DVD.2C_or_BD) the image onto it   
 ```
-# cdrecord blank=fast
-# cdrecord -overburn archlinux-corefreq.iso 
+# cdrecord dev=/dev/cdrom blank=fast
+# cdrecord dev=/dev/cdrom -overburn archlinux-corefreq.iso
 ```
 Reboot the computer from the CDROM   
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step1.png "SysLinux")
