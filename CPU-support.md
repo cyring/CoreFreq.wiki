@@ -1,0 +1,1 @@
+Intel 6700HQ: https://gist.github.com/pmav99/76410b9c52e71dba05040402a3b8900f
