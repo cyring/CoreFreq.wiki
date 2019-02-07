@@ -1,5 +1,7 @@
 # Processors
 
+If you are interested in helping corefreq, please add the corefreq output about your system. Thank you :)
+
 ## Intel
 
 ### Intel Desktops
