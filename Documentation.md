@@ -6,6 +6,7 @@
   * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop
 Processor Series on 32-nm Process Datasheet, Volume 2
   * Intel® Core™ i5-600, i3-500 Desktop Processor Series and Intel® Pentium® Desktop Processor 6000 Series Datasheet – Volume 2
+  * Intel® Xeon® Processor 3500 Series Datasheet, Volume 2 [Nehalem-WS1S]
   * 2nd Generation Intel® Core™ Processor Family Desktop, Intel® Pentium® Processor Family Desktop, and Intel® Celeron® Processor Family Desktop Datasheet, Volumes 1 and 2
   * Desktop 3rd Generation Intel® CoreTM Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family - Volumes 1 and 2
   * Mobile 3rd Generation Intel® CoreTM Processor Family, Mobile Intel® Pentium® Processor Family, and
@@ -20,6 +21,8 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 7th Generation Intel® Processor Families for S Platforms Datasheet, Volume 2 of 2
   * 7th Generation Intel® Processor Families for H Platforms Datasheet, Volume 2 of 2
   * 7th Gen (U/Y) and 8th Gen (U Quad-Core) Intel® Processor Families Datasheet, Vol. 2
+  * 8th Generation Intel® Core™ Processor Families Datasheet – Volume 2 of 2 [Whiskey Lake]
+  * 8th and 9th Generation Intel® Core™ Processor Families and Intel® Xeon® E Processor Family Datasheet – Volume 2 of 2 [Coffee Lake] [Coffee Lake Refresh]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
