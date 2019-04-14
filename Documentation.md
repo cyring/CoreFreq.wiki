@@ -1,6 +1,9 @@
 # Online
 ## Intel® 64 and IA-32 Architectures Software Developer Manuals
-* Intel® 64 and IA-32 architectures software developer's manuals (SDM) [repository](https://software.intel.com/en-us/articles/intel-sdm)
+  * Intel® 64 and IA-32 architectures software developer's manuals (SDM) [repository](https://software.intel.com/en-us/articles/intel-sdm)  
+  * Intel® Core™ Processors [Technical Resources](https://www.intel.com/content/www/us/en/products/docs/processors/core/core-technical-resources.html)  
+  * Intel® Xeon® Processors [Technical Resources](https://www.intel.com/content/www/us/en/processors/xeon/xeon-technical-resources.html)  
+  * Intel Atom® Processor [Technical Resources](https://www.intel.com/content/www/us/en/processors/atom/atom-technical-resources.html)  
 ### Processor
   * Intel® Core™ i7-800 and i5-700 Desktop Processor Series Datasheet – Volume 2
   * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop
