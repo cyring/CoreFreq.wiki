@@ -7,6 +7,7 @@ _CoreFreq_ is incompatible with the below softwares.
 In [watchdog_hld.c](http://lxr.free-electrons.com/source/kernel/watchdog_hld.c#L142)  
 `int watchdog_nmi_enable(unsigned int cpu)`
 
+- perf  
 - pmu_intel  
 In [pmu_intel.c](http://lxr.free-electrons.com/source/arch/x86/kvm/pmu_intel.c#L38)  
 `static void reprogram_fixed_counters(struct kvm_pmu *pmu, u64 data)`  
