@@ -1,10 +1,20 @@
-Download the CoreFreq Live CD (710 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
-Next [blank](https://wiki.archlinux.org/index.php/Optical_disc_drive#Erasing_CD-RW_and_DVD-RW) a CD and [burn](https://wiki.archlinux.org/index.php/Optical_disc_drive#Burning_an_ISO_image_to_CD.2C_DVD.2C_or_BD) the image onto it   
+1. Download the CoreFreq Live CD (713 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
+* Next, [blank](https://wiki.archlinux.org/index.php/Optical_disc_drive#Erasing_CD-RW_and_DVD-RW) a CD and [burn](https://wiki.archlinux.org/index.php/Optical_disc_drive#Burning_an_ISO_image_to_CD.2C_DVD.2C_or_BD) the image onto it:  
 ```
 # cdrecord dev=/dev/cdrom blank=fast
 # cdrecord dev=/dev/cdrom -overburn archlinux-corefreq.iso
+```  
+* Or, copy the image to a flash disk:  
 ```
-Reboot the computer from the CDROM   
+# dd status=progress if=archlinux-corefreq.iso of=/dev/sdx
+# sync
+```  
+
+**warning**: `/dev/sdx` is the block device name of the flash disk.  
+  Make sure to not use one referring to the system and data disks.  
+  `lsblk` lists information about all available block devices.  
+
+2. Reboot the computer from the CDROM   
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step1.png "SysLinux")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step2.png "Boot Linux")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step3.png "Systemd")
