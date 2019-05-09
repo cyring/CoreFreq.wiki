@@ -14,6 +14,8 @@ If you are interested in helping corefreq, please add the corefreq output about 
 
 ### Intel Servers
 
+- [i7-2710QE](https://gist.github.com/cyring/4e9c13084f78d6515d4063171ecd230a)
+
 ## AMD
 
 ## ARM
