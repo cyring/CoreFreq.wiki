@@ -11,6 +11,8 @@ If you are interested in helping corefreq, please add the corefreq output about 
 
 ### Intel Servers
 
+- [Intel i7-6700](https://gist.github.com/cyring/7509077959ccc24930526b949380d796)
+
 ## AMD
 
 ## ARM
