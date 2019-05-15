@@ -12,9 +12,10 @@ Thank you :)
 ### Intel Laptops
 
 - [Intel 6700HQ](https://gist.github.com/pmav99/76410b9c52e71dba05040402a3b8900f)
+- [i7-2710QE](https://gist.github.com/cyring/4e9c13084f78d6515d4063171ecd230a)
 
 ### Intel Servers
 
-- [i7-2710QE](https://gist.github.com/cyring/4e9c13084f78d6515d4063171ecd230a)
+- [Xeon W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5ac)
 
 ## AMD
