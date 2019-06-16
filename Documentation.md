@@ -57,6 +57,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Intel® 64 and IA-32 Architectures Software Developer’s Manual : [System Programming Guide](http://blog.cyring.free.fr/images/Documentation/Intel%20Sytem%20Programming%20Guide%20-%20253669-047US.pdf)
 * [Performance Analysis Guide](http://blog.cyring.free.fr/images/Documentation/performance_analysis_guide.pdf) for Intel® Core™ i7 Processor and Intel® Xeon™ 5500 processors
 * Advanced Configuration and Power Interface (ACPI) Specification
+* [DMTF](https://www.dmtf.org/standards/smbios) - System Management BIOS (SMBIOS) Reference Specification
 # White Paper
 * Intel® [Turbo Boost Technology](http://blog.cyring.free.fr/images/Documentation/Intel%20TurboBoostWhitePaper.pdf) in Intel® Core™ Microarchitecture (Nehalem) Based Processors
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
