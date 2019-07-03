@@ -8,6 +8,7 @@ Thank you :)
 ### Intel Desktops
 
 - [i7-6700](https://gist.github.com/cyring/7509077959ccc24930526b949380d796)
+- [i5-6600K](https://gist.github.com/cyring/63aa0c84aec874a0e2f1c4782d338c4a)
 
 ### Intel Laptops
 
