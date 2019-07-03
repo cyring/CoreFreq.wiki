@@ -21,6 +21,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Mobile 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
   * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volumes 1 and 2
   * 6th Generation Intel® Processor Datasheet for U/Y-Platforms Datasheet – Volume 2 of 2
+  * Intel® Xeon® Processor E3 v2 and E7 v2 Product Families Uncore Performance Monitoring Reference Manual
   * Intel® Xeon® Processor E3-1200 v5 Product Family Datasheet, Volume 2 of 2
   * 7th Generation Intel® Processor Families for S Platforms Datasheet, Volume 2 of 2
   * 7th Generation Intel® Processor Families for H Platforms Datasheet, Volume 2 of 2
