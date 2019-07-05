@@ -20,5 +20,6 @@ Thank you :)
 ### Intel Servers
 
 - [Xeon W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5ac)
+- [Xeon E5-1607 v2](https://gist.github.com/cyring/4c1a1f895e53ece642a52c368bdbaf3b)
 
 ## AMD
