@@ -24,3 +24,7 @@ Thank you :)
 - [Xeon E5-1607 v2](https://gist.github.com/cyring/4c1a1f895e53ece642a52c368bdbaf3b)
 
 ## AMD
+
+### AMD Desktops
+
+- [Ryzen 7 2700X](https://gist.github.com/cyring/1c1f1fcb87f8305973b29d0423edaccd)
