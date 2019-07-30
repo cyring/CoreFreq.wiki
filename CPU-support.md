@@ -28,3 +28,7 @@ Thank you :)
 ### AMD Desktops
 
 - [Ryzen 7 2700X](https://gist.github.com/cyring/1c1f1fcb87f8305973b29d0423edaccd)
+
+### AMD Servers
+
+- [Opteron 6386 SE](https://gist.github.com/cyring/ad4d4a46bacdb814066eda0134957081)
