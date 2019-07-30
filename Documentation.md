@@ -44,13 +44,14 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® 8 Series/C220 Series Chipset Family Platform Controller Hub (PCH) Datasheet
   * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
 ## AMD Developer Guides, Manuals & ISA Documents
+* [AMD Tech Docs](https://www.amd.com/en/support/tech-docs)
 * AMD BIOS and Kernel Developer’s Guide (BKDG) [repository](http://developer.amd.com/resources/developer-guides-manuals)
 * AMD I/O Virtualization Technology (IOMMU) Specification
 ### Processor
   * BIOS and Kernel Developer's Guide for AMD NPT Family 0Fh Processors
   * AMD64 Architecture Programmer’s Manual Volume 2: System Programming
   * AMD64 Architecture Programmer’s Manual Volume 3: General-Purpose and System Instructions
-  * Processor Programming Reference (PPR) for AMD Family 17h Models [00h-0Fh] [01h], Revision B1 Processors
+  * Processor Programming Reference (PPR) for AMD Family 17h 
 # Specification
 * Intel® 64 Architecture [x2APIC Specification](http://blog.cyring.free.fr/images/Documentation/Intel%2064-architecture-x2apic-specification.pdf)
 * Intel® Microarchitecture Codename Nehalem Performance Monitoring Unit Programming Guide (Nehalem Core PMU)
