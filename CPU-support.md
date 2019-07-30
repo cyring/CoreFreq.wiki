@@ -28,6 +28,7 @@ Thank you :)
 ### AMD Desktops
 
 - [Ryzen 7 2700X](https://gist.github.com/cyring/1c1f1fcb87f8305973b29d0423edaccd)
+- [Threadripper 2950X](https://gist.github.com/cyring/bda0ba6213d668f66fe5e4778b0e28ad)
 
 ### AMD Servers
 
