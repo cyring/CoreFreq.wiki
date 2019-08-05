@@ -14,6 +14,8 @@
   Make sure to not use one referring to the system and data disks.  
   `lsblk` lists information about all available block devices.  
 
+* On Windows, run (Rufus)[https://rufus.ie] to easily prepare the boot medium from the downloaded _CoreFreq_ ISO image
+
 2. Reboot the computer from the CDROM   
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step1.png "SysLinux")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step2.png "Boot Linux")
