@@ -10,13 +10,13 @@
 # sync
 ```  
 
-**warning**: `/dev/sdx` is the block device name of the flash disk.  
+  **warning**: `/dev/sdx` is the block device name of the flash disk.  
   Make sure to not use one referring to the system and data disks.  
   `lsblk` lists information about all available block devices.  
 
-* On Windows, run (Rufus)[https://rufus.ie] to easily prepare the boot medium from the downloaded _CoreFreq_ ISO image
+* On Windows, run [Rufus] (https://rufus.ie) to easily prepare the boot medium from the downloaded _CoreFreq_ ISO image
 
-2. Reboot the computer from the CDROM   
+2. Reboot the computer from the CD-ROM, or the flash media  
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step1.png "SysLinux")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step2.png "Boot Linux")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step3.png "Systemd")
