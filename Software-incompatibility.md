@@ -29,3 +29,5 @@ shutdown -r now
 - qemu-system-x86_64  
   when running qemu with argument -cpu <model> , QEMU takes the leadership on the PMC counters;
 some MSR registers are not implemented thus ratios are unavailable.  
+
+- k10temp module: _CoreFreq_ claims an exclusive access to the SMU thermal sensors registers
