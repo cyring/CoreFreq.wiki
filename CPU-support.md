@@ -12,9 +12,10 @@ Thank you :)
 
 ### Intel Laptops
 
-- [6700HQ](https://gist.github.com/pmav99/76410b9c52e71dba05040402a3b8900f)
+- [i7-6700HQ](https://gist.github.com/pmav99/76410b9c52e71dba05040402a3b8900f)
 - [i7-2710QE](https://gist.github.com/cyring/4e9c13084f78d6515d4063171ecd230a)
 - [i7-4650U](https://gist.github.com/cyring/bbb8c8eec31eb0a0b8f3b2d7e8fc82bf)
+- [i7-720QM](https://gist.github.com/cyring/9d23099276e55d66a5738265fb41d70f)
 - [i5-8250U](https://gist.github.com/JohnAZoidberg/7af1d420062e6194d9e481ad66c58cd0)
 
 ### Intel Servers
