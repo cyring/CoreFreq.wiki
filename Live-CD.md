@@ -28,6 +28,6 @@
 
   See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) à sample of Processors tested with _CoreFreq_  
 
-4. Packagers attention  
+4. Packaging guidelines  
 
   How to build the CoreFreq Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
