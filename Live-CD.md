@@ -23,5 +23,8 @@
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step4.png "Compile")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step4bis.png "Update")
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step5.png "CoreFreq")
+3. Screenshots 
+See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) à sample of Processors tested with _CoreFreq_
 
+* Packagers
 How to build the CoreFreq Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
