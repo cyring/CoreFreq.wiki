@@ -4,7 +4,7 @@
 # cdrecord dev=/dev/cdrom blank=fast
 # cdrecord dev=/dev/cdrom -overburn archlinux-corefreq.iso
 ```  
-* Or, copy the image to a flash disk:  
+* On Linux, copy the image to a flash disk:  
 ```
 # dd status=progress if=archlinux-corefreq.iso of=/dev/sdx
 # sync
