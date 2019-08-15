@@ -26,7 +26,7 @@
 
 3. Screenshots 
 
-  See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) à sample of Processors tested with _CoreFreq_  
+  See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) a sample of Processors tested with _CoreFreq_  
 
 4. Packaging guidelines  
 
