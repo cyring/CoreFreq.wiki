@@ -7,7 +7,9 @@
       * see [watchdog_hld.c](http://lxr.free-electrons.com/source/kernel/watchdog_hld.c#L142)  
 `int watchdog_nmi_enable(unsigned int cpu)`
   * workaround  
-    `make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF`
+```
+make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
+```
 
 * pmu_intel  
   * symptoms  
@@ -17,7 +19,9 @@
     * see [core.c](http://lxr.free-electrons.com/source/arch/x86/events/intel/core.c#L1931)  
 `static void intel_pmu_nhm_workaround(void)`  
   * workaround  
-    `make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF`
+```
+make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
+```
 
 * numatop
   * symptoms  
@@ -57,4 +61,6 @@ some MSR registers are not implemented thus ratios are unavailable.
   * symptoms  
     PMC fixed counters `CORE_PERF_FIXED_CTR1` and `CORE_PERF_FIXED_CTR2` usage conflict.  
   * workaround  
-    `make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF`
+```
+make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
+```
