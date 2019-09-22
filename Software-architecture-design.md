@@ -1,3 +1,6 @@
+**Outdated specification**  
+***
+
 # Architecture  
 ## Producer / Consumer 
 * One Producer instance per CPU  
