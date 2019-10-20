@@ -23,6 +23,7 @@ Thank you :)
 - [Xeon W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5ac)
 - [Xeon W3530](https://gist.github.com/cyring/ab59b664892bec6a20ca9965f8b8c989)
 - [Xeon E5-1607 v2](https://gist.github.com/cyring/4c1a1f895e53ece642a52c368bdbaf3b)
+- [Xeon E5-2660 v2](https://gist.github.com/cyring/7b1fcd9270ff94a8fdf1b8e970080295)
 
 ## AMD
 
