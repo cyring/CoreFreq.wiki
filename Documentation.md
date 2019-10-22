@@ -45,6 +45,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
 ## AMD Developer Guides, Manuals & ISA Documents
 * [AMD Tech Docs](https://www.amd.com/en/support/tech-docs)
+* EPYC Resources - [Specs and Manuals](https://developer.amd.com/resources/epyc-resources/epyc-specifications)
 * AMD BIOS and Kernel Developer’s Guide (BKDG) [repository](http://developer.amd.com/resources/developer-guides-manuals)
 * AMD I/O Virtualization Technology (IOMMU) Specification
 ### Processor
