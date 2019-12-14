@@ -58,12 +58,6 @@ some MSR registers are not implemented thus ratios are unavailable.
   * workaround  
     none
 
-### k10temp and Zenpower kernel modules
-  * symptoms  
-    _CoreFreq_ claims an exclusive access to the SMU thermal sensors registers
-  * workaround  
-    Unload both modules prior starting _CoreFreq_
-
 ### perf  
   * symptoms  
     PMC fixed counters `MSR_CORE_PERF_FIXED_CTR0`, `CORE_PERF_FIXED_CTR1` and `CORE_PERF_FIXED_CTR2` usage conflict.  
@@ -72,3 +66,9 @@ some MSR registers are not implemented thus ratios are unavailable.
 make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
 ```
    _remark: this will only solve the UCC and URC counters, not INST counter_  
+
+## _CoreFreq_ changes:  
+
+### k10temp and Zenpower kernel modules
+  * solved  
+    _CoreFreq_ can now share the access to the SMU thermal sensors registers with any modules which make use of the Linux kernel API
