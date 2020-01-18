@@ -17,7 +17,7 @@ Processor Series on 32-nm Process Datasheet, Volume 2
 Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Mobile 3rd Generation Intel® CoreTM Processor Family Specification Update
   * Desktop 4th Generation Intel® Core™ Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family Datasheet – Volume 2 of 2
-  * Mobile 4th Generation Intel® Core™ Processor Family, Mobile Intel® Pentium® Processor Family, and Mobile Intel® Celeron® Processor Family Datasheet – Volume 2 of 2
+  * Mobile 4th Generation Intel® Core™ Processor Family, Mobile Intel® Pentium® Processor Family, and Mobile Intel® Celeron® Processor Family Datasheets – Volume 2 of 2 [M-Processor; H-Processor; U-Processor; Y-Processor]
   * Desktop 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
   * Mobile 5th Generation Intel® Core™ Processor Family Datasheet – Volume 2 of 2
   * 6th Generation Intel® Processor Datasheet for S-Platforms Datasheet – Volumes 1 and 2
