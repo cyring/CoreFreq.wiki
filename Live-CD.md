@@ -1,4 +1,4 @@
-1. Download the CoreFreq Live CD (767 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
+1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD (767 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
 * Next, [blank](https://wiki.archlinux.org/index.php/Optical_disc_drive#Erasing_CD-RW_and_DVD-RW) a CD and [burn](https://wiki.archlinux.org/index.php/Optical_disc_drive#Burning_an_ISO_image_to_CD.2C_DVD.2C_or_BD) the image onto it:  
 ```
 # cdrecord dev=/dev/cdrom blank=fast
@@ -14,7 +14,7 @@
   Make sure to not use one referring to the system and data disks.  
   `lsblk` lists information about all available block devices.  
 
-* On Windows, run [Rufus](https://rufus.ie) to easily prepare the boot medium from the downloaded _CoreFreq_ ISO image
+* On Windows, run [Rufus](https://rufus.ie) to easily prepare the boot medium from the downloaded _[CoreFreq](https://github.com/cyring/CoreFreq)_ ISO image
 
 2. Reboot the computer from the CD-ROM, or the flash disk  
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step1.png "SysLinux")
@@ -26,8 +26,8 @@
 
 3. Screenshots 
 
-  See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) a sample of Processors tested with _CoreFreq_  
+  See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) a sample of Processors tested with _[CoreFreq](https://github.com/cyring/CoreFreq)_  
 
 4. Packaging guidelines  
 
-  How to build the CoreFreq Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
+  How to build the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
