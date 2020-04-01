@@ -1,6 +1,6 @@
 # Processors
 
-If you are interested in helping _CoreFreq_, please add some `corefreq-cli` outputs about your system.  
+If you are interested in helping _[CoreFreq](https://github.com/cyring/CoreFreq)_, please add some `corefreq-cli` outputs about your system.  
 Thank you :)
 
 ## Intel
