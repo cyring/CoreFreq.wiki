@@ -18,6 +18,7 @@ Thank you :)
 - [i7-4650U](https://gist.github.com/cyring/bbb8c8eec31eb0a0b8f3b2d7e8fc82bf)
 - [i7-720QM](https://gist.github.com/cyring/9d23099276e55d66a5738265fb41d70f)
 - [i5-8250U](https://gist.github.com/JohnAZoidberg/7af1d420062e6194d9e481ad66c58cd0)
+- [i5-4200U]()
 
 ### Intel Servers
 
