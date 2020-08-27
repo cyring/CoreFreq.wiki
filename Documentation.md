@@ -68,6 +68,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
 * The Architecture of the Nehalem Processor and Nehalem-EP SMP Platforms
 # Technical Note
+* Micron [3-Dimensional Stack (3DS) DDR4 SDRAM](https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr4/16gb_32gb_x4_x8_3ds_ddr4_sdram.pdf)
 * Micron [DDR3 Power-Up, Initialization, and Reset](http://blog.cyring.free.fr/images/Documentation/DDR3%20Power-Up%20Initialization%20and%20Reset.pdf)
 * Micron [DDR2 Offers New Features/Functionality](http://blog.cyring.free.fr/images/Documentation/TN-47-02%20DDR2.pdf)
 * Intel [Speculative Execution Side Channel Mitigations](https://en.wikipedia.org/wiki/Speculative_Store_Bypass)
