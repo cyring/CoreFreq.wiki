@@ -71,5 +71,5 @@ make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
 
 ### k10temp and Zenpower kernel modules
   * **EDIT**: Unsolved  
-    _CoreFreq_ can not share the access to the SMU registers with any modules which make use of the Linux kernel function `amd_smn_read()` or directly to the SMU.  
-  _CoreFreq_ claims a unique access to the AMD Zen architecture for thermal sensors, voltages and so on
+    _CoreFreq_ **can not share** the access to the **SMU registers** with any modules which make use of the Linux kernel function `amd_smn_read()` or directly to the SMU.  
+  _CoreFreq_ claims a **unique access** to the AMD Zen architecture for thermal sensors, voltages and so on.
