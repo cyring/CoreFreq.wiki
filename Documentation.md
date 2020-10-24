@@ -34,6 +34,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
   * Intel® Pentium® Processor N3500-series, J2850, J2900, and Intel® Celeron® Processor N2900-series, N2800-series, J1800-series, J1900, J1750 Datasheet
+  * Intel Atom® Processor E3800 Product Family Datasheet
 ### Chipset
   * Mobile Intel® 945 Express Chipset Family Datasheet
   * Intel® 955X Express Chipset Datasheet
@@ -57,6 +58,9 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Processor Programming Reference (PPR) for AMD Family 17h 
   * NUMA Topology for AMD EPYC™ Naples Family Processors
   * Socket SP3 Platform NUMA Topology for AMD Family 17h
+  * AMD 3DNow! Technology Manual
+### Motherboards
+  * ASUS ROG Crosshair VIII Hero (WI-FI) [BIOS & FIRMWARE](https://www.asus.com/us/Motherboards/ROG-Crosshair-VIII-Hero-WI-FI/HelpDesk_BIOS/)
 # Specification
 * Intel® 64 Architecture [x2APIC Specification](http://blog.cyring.free.fr/images/Documentation/Intel%2064-architecture-x2apic-specification.pdf)
 * Intel® Microarchitecture Codename Nehalem Performance Monitoring Unit Programming Guide (Nehalem Core PMU)
@@ -70,11 +74,14 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
 * The Architecture of the Nehalem Processor and Nehalem-EP SMP Platforms
 # Technical Note
+* [JEDEC standard DDR4 module](https://en.wikipedia.org/wiki/DDR4_SDRAM#JEDEC_standard_DDR4_module)
+* Micron DDR4 Point-to-Point Design Guide
 * Micron [3-Dimensional Stack (3DS) DDR4 SDRAM](https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr4/16gb_32gb_x4_x8_3ds_ddr4_sdram.pdf)
 * Micron [DDR3 Power-Up, Initialization, and Reset](http://blog.cyring.free.fr/images/Documentation/DDR3%20Power-Up%20Initialization%20and%20Reset.pdf)
 * Micron [DDR2 Offers New Features/Functionality](http://blog.cyring.free.fr/images/Documentation/TN-47-02%20DDR2.pdf)
 * Intel [Speculative Execution Side Channel Mitigations](https://en.wikipedia.org/wiki/Speculative_Store_Bypass)
 * winbond W83627EHF/EF  W83627EHG/EG WINBOND LPC I/O
+* NCT6791D Nuvoton LPC I/O
 # Linux
 * [Understanding the Linux Kernel](https://lire.amazon.fr/kp/embed?asin=B0043D2E54&preview=newtab&linkCode=kpe&ref_=cm_sw_r_kb_dp_lBGAzbD9RRQ4Y), Third Edition
 * [Linux Device Drivers](https://lwn.net/Kernel/LDD3/), Third Edition
