@@ -20,6 +20,7 @@ Thank you :)
 - [i5-8250U](https://gist.github.com/JohnAZoidberg/7af1d420062e6194d9e481ad66c58cd0)
 - [i5-4200U](https://gist.github.com/cyring/00191c52bc5958f52a53eb18435e4cdd)
 - [i7-8850H](https://gist.github.com/cyring/293d59626b81030cf174bfbe480fc695)
+- [N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
 
 ### Intel Servers
 
