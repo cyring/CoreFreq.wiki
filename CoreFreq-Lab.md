@@ -1,0 +1,14 @@
+![DSC_0053](https://user-images.githubusercontent.com/11563789/88806627-f5697580-d1b0-11ea-8988-ce1184e727d6.JPG)
+
+Intel Xeon W3690 (left) ...... AMD Ryzen 3950X (right) 
+
+![DSC_0012](https://user-images.githubusercontent.com/11563789/88806294-855aef80-d1b0-11ea-9f81-634582b00e0c.JPG)
+* Ryzen 9 3950X
+* Dual 16GB G.Skill GTZN @ 3600 MHz CL 16
+* ROG Crosshair VIII Hero (WI-FI ed.)
+* NVMe Rocket 1GB PCIe 4.0 (Heatsink ed.)
+* Fractal Define 7 TG grey case 
+* Celsius+ S36 Dynamic AIO WC
+* SeaSonic Focus GX-850 PSU
+* GTX 570 GPU
+* [ArchLinux](https://www.archlinux.org)
