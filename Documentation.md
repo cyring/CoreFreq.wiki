@@ -80,8 +80,9 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Micron [DDR3 Power-Up, Initialization, and Reset](http://blog.cyring.free.fr/images/Documentation/DDR3%20Power-Up%20Initialization%20and%20Reset.pdf)
 * Micron [DDR2 Offers New Features/Functionality](http://blog.cyring.free.fr/images/Documentation/TN-47-02%20DDR2.pdf)
 * Intel [Speculative Execution Side Channel Mitigations](https://en.wikipedia.org/wiki/Speculative_Store_Bypass)
-* winbond W83627EHF/EF  W83627EHG/EG WINBOND LPC I/O
-* NCT6791D Nuvoton LPC I/O
+* ITE Tech. IT8720F EC - LPC I/O Specification V0.1
+* Winbond W83627EHF/EF W83627EHG/EG WINBOND LPC I/O
+* Nuvoton NCT6791D LPC I/O
 # Linux
 * [Understanding the Linux Kernel](https://lire.amazon.fr/kp/embed?asin=B0043D2E54&preview=newtab&linkCode=kpe&ref_=cm_sw_r_kb_dp_lBGAzbD9RRQ4Y), Third Edition
 * [Linux Device Drivers](https://lwn.net/Kernel/LDD3/), Third Edition
