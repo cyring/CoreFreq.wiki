@@ -30,6 +30,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 7th Gen (U/Y) and 8th Gen (U Quad-Core) Intel® Processor Families Datasheet, Vol. 2
   * 8th Generation Intel® Core™ Processor Families Datasheet – Volume 2 of 2 [Whiskey Lake]
   * 8th and 9th Generation Intel® Core™ Processor Families and Intel® Xeon® E Processor Family Datasheet – Volume 2 of 2 [Coffee Lake] [Coffee Lake Refresh]
+  * 10th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Comet Lake]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
