@@ -1,1 +1,0 @@
-CoreFreq for AMD Ryzen 7 1700X Processor
