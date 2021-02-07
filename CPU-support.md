@@ -12,6 +12,7 @@ Thank you :)
 
 ### Intel Laptops
 
+- [i7-640M](https://gist.github.com/svmlegacy/c7ee6ea07e67a6e2e065ec9525d3eb41)
 - [i7-9750H](https://gist.github.com/cyring/8c781eb81a8d61e736920da70ad7fcf8)
 - [i7-6700HQ](https://gist.github.com/pmav99/76410b9c52e71dba05040402a3b8900f)
 - [i7-2710QE](https://gist.github.com/cyring/4e9c13084f78d6515d4063171ecd230a)
