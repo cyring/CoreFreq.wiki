@@ -7,27 +7,27 @@ Thank you :)
 
 ### Intel Desktops
 
-- [i7-6700](https://gist.github.com/cyring/7509077959ccc24930526b949380d796)
 - [i5-6600K](https://gist.github.com/cyring/63aa0c84aec874a0e2f1c4782d338c4a)
+- [i7-6700](https://gist.github.com/cyring/7509077959ccc24930526b949380d796)
 
 ### Intel Laptops
 
 - [i7-640M](https://gist.github.com/svmlegacy/c7ee6ea07e67a6e2e065ec9525d3eb41)
-- [i7-740QM](https://gist.github.com/svmlegacy/5911e0c5d8d423f3dc4dc4fe9aa31ceb)
-- [i7-9750H](https://gist.github.com/cyring/8c781eb81a8d61e736920da70ad7fcf8)
-- [i7-6700HQ](https://gist.github.com/pmav99/76410b9c52e71dba05040402a3b8900f)
-- [i7-2710QE](https://gist.github.com/cyring/4e9c13084f78d6515d4063171ecd230a)
-- [i7-4650U](https://gist.github.com/cyring/bbb8c8eec31eb0a0b8f3b2d7e8fc82bf)
 - [i7-720QM](https://gist.github.com/cyring/9d23099276e55d66a5738265fb41d70f)
-- [i5-8250U](https://gist.github.com/JohnAZoidberg/7af1d420062e6194d9e481ad66c58cd0)
+- [i7-740QM](https://gist.github.com/svmlegacy/5911e0c5d8d423f3dc4dc4fe9aa31ceb)
+- [i7-2710QE](https://gist.github.com/cyring/4e9c13084f78d6515d4063171ecd230a)
 - [i5-4200U](https://gist.github.com/cyring/00191c52bc5958f52a53eb18435e4cdd)
+- [i7-4650U](https://gist.github.com/cyring/bbb8c8eec31eb0a0b8f3b2d7e8fc82bf)
+- [i7-6700HQ](https://gist.github.com/pmav99/76410b9c52e71dba05040402a3b8900f)
+- [i5-8250U](https://gist.github.com/JohnAZoidberg/7af1d420062e6194d9e481ad66c58cd0)
 - [i7-8850H](https://gist.github.com/cyring/293d59626b81030cf174bfbe480fc695)
+- [i7-9750H](https://gist.github.com/cyring/8c781eb81a8d61e736920da70ad7fcf8)
 - [N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
 
 ### Intel Servers
 
-- [Xeon W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5ac)
 - [Xeon W3530](https://gist.github.com/cyring/ab59b664892bec6a20ca9965f8b8c989)
+- [Xeon W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5ac)
 - [Xeon E5-1607 v2](https://gist.github.com/cyring/4c1a1f895e53ece642a52c368bdbaf3b)
 - [Xeon E5-2660 v2](https://gist.github.com/cyring/7b1fcd9270ff94a8fdf1b8e970080295)
 - [Xeon E5-2660 v2](https://gist.github.com/cyring/ab4d38e96a59d48431f31c085394cd64)
@@ -38,10 +38,10 @@ Thank you :)
 
 - [Ryzen 7 1700X](https://gist.github.com/svmlegacy/bc927a032b1555458a597596b8195b13)
 - [Ryzen 7 2700X](https://gist.github.com/cyring/1c1f1fcb87f8305973b29d0423edaccd)
-- [Ryzen 5 3600X](https://gist.github.com/cyring/40c0a707238f96b207dcb2c028285aa2) 
 - [Threadripper 2950X](https://gist.github.com/cyring/bda0ba6213d668f66fe5e4778b0e28ad)
+- [Ryzen 5 3600X](https://gist.github.com/cyring/40c0a707238f96b207dcb2c028285aa2) 
 
 ### AMD Servers
 
-- [EPYC 7451 24-Core](https://gist.github.com/cyring/41f61cfa1db0c01c17303d47a46b3df0)
 - [Opteron 6386 SE](https://gist.github.com/cyring/ad4d4a46bacdb814066eda0134957081)
+- [EPYC 7451 24-Core](https://gist.github.com/cyring/41f61cfa1db0c01c17303d47a46b3df0)
