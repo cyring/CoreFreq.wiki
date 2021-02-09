@@ -9,6 +9,7 @@ Thank you :)
 
 - [i5-6600K](https://gist.github.com/cyring/63aa0c84aec874a0e2f1c4782d338c4a)
 - [i7-6700](https://gist.github.com/cyring/7509077959ccc24930526b949380d796)
+- [i3-8121U](https://gist.github.com/svmlegacy/b181001ad9263a9f8eccd7eebdae4a6f)
 
 ### Intel Laptops
 
