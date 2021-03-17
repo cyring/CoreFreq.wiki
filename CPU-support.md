@@ -42,6 +42,7 @@ Thank you :)
 - [Ryzen 7 2700X](https://gist.github.com/cyring/1c1f1fcb87f8305973b29d0423edaccd)
 - [Threadripper 2950X](https://gist.github.com/cyring/bda0ba6213d668f66fe5e4778b0e28ad)
 - [Ryzen 5 3600X](https://gist.github.com/cyring/40c0a707238f96b207dcb2c028285aa2) 
+- [Ryzen 9 3950X](https://gist.github.com/cyring/3d038a537cfae0383602823a94136ab6)
 
 ### AMD Servers
 
