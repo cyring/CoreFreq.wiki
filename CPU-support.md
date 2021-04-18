@@ -25,6 +25,7 @@ Thank you :)
 - [i7-8850H](https://gist.github.com/cyring/293d59626b81030cf174bfbe480fc695)
 - [i7-9750H](https://gist.github.com/cyring/8c781eb81a8d61e736920da70ad7fcf8)
 - [N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
+- [N4100](https://gist.github.com/cyring/449e52598ab241f8d74470e403d14b8f)
 
 ### Intel Servers
 
