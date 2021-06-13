@@ -25,6 +25,7 @@ Thank you :)
 - [i5-8250U](https://gist.github.com/JohnAZoidberg/7af1d420062e6194d9e481ad66c58cd0)
 - [i7-8850H](https://gist.github.com/cyring/293d59626b81030cf174bfbe480fc695)
 - [i7-9750H](https://gist.github.com/cyring/8c781eb81a8d61e736920da70ad7fcf8)
+- [i7-10510U](https://gist.github.com/svmlegacy/7dcc6a95fad4b7989e3fb55bb8426bf4)
 - [N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
 - [N4100](https://gist.github.com/cyring/449e52598ab241f8d74470e403d14b8f)
 
