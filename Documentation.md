@@ -47,6 +47,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® 6 Series Chipset and Intel® C200 Series Chipset Datasheet
   * Intel® 8 Series/C220 Series Chipset Family Platform Controller Hub (PCH) Datasheet
   * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
+  * Intel® 400 Series Chipset Family On-Package Platform Controller Hub Datasheet - Volume 1 of 2
   * Intel® Virtualization Technology for Directed I/O - Architecture Specification
 ## AMD Developer Guides, Manuals & ISA Documents
 * [AMD Tech Docs](https://www.amd.com/en/support/tech-docs)
