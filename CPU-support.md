@@ -44,6 +44,7 @@ Thank you :)
 
 ### AMD Desktops
 
+- [Athlon 200GE](https://gist.github.com/cyring/be67b21e3fd6ea14121352581c3adf4b)
 - [Ryzen 7 1700X](https://gist.github.com/svmlegacy/bc927a032b1555458a597596b8195b13)
 - [Ryzen 7 2700X](https://gist.github.com/cyring/1c1f1fcb87f8305973b29d0423edaccd)
 - [Threadripper 2950X](https://gist.github.com/cyring/bda0ba6213d668f66fe5e4778b0e28ad)
