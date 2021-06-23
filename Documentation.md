@@ -60,6 +60,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * AMD64 Architecture Programmer’s Manual Volume 2: System Programming
   * AMD64 Architecture Programmer’s Manual Volume 3: General-Purpose and System Instructions
   * Processor Programming Reference (PPR) for AMD Family 17h 
+  * Processor Programming Reference (PPR) for AMD Family 19h
   * NUMA Topology for AMD EPYC™ Naples Family Processors
   * Socket SP3 Platform NUMA Topology for AMD Family 17h
   * AMD 3DNow! Technology Manual
