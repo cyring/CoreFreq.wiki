@@ -50,7 +50,7 @@ Thank you :)
 
 ### AMD Desktops
 
-- [PRO A10-8570](https://gist.github.com/svmlegacy/07f7dac5485bf7a4569019d5ee1738fa)
+- [PRO A6-8570](https://gist.github.com/svmlegacy/07f7dac5485bf7a4569019d5ee1738fa)
 - [Athlon 200GE](https://gist.github.com/cyring/be67b21e3fd6ea14121352581c3adf4b)
 - [Ryzen 7 1700X](https://gist.github.com/svmlegacy/bc927a032b1555458a597596b8195b13)
 - [Ryzen 7 2700X](https://gist.github.com/cyring/1c1f1fcb87f8305973b29d0423edaccd)
