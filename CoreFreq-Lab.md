@@ -4,7 +4,8 @@ Intel Xeon W3690 (left) ...... AMD Ryzen 3950X (right)
 
 ![DSC_0012](https://user-images.githubusercontent.com/11563789/88806294-855aef80-d1b0-11ea-9f81-634582b00e0c.JPG)
 * Ryzen 9 3950X
-* Dual 16GB G.Skill GTZN @ 3733 MHz CL[16-16-16-16-36] @ 1.35V ([F4-3600C16D-32GTZN](https://www.gskill.com/product/165/299/1562839473/F4-3600C16D-32GTZNTrident-Z-NeoDDR4-3600MHz-CL16-16-16-36-1.35V32GB-(2x16GB)))
+* Dual 16GB G.Skill GTZN @ 3600 MHz CL[16-16-16-16-36] @ 1.35V ([F4-3600C16D-32GTZN](https://www.gskill.com/product/165/299/1562839473/F4-3600C16D-32GTZNTrident-Z-NeoDDR4-3600MHz-CL16-16-16-36-1.35V32GB-(2x16GB)))
+* FCLK 1800 MHz
 * ROG Crosshair VIII Hero (WI-FI ed.) [BIOS Log](https://gist.github.com/cyring/fcb87d9280366e5eadddd0d34740bdc5)
 * NVMe Rocket 1GB PCIe 4.0 (Heatsink ed.)
 * Fractal Define 7 TG grey case 
