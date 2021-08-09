@@ -95,7 +95,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * [Linux Device Drivers](https://lwn.net/Kernel/LDD3/), Third Edition
 * Kernel Driver mmap Handler Exploitation Whitepaper @ [MWR InfoSecurity](https://labs.mwrinfosecurity.com/publications/kernel-driver-mmap-handler-exploitation)
 ## Open Software
-* The Linux Kernel Module Programming [Guide](http://blog.cyring.free.fr/images/Documentation/lkmpg.pdf)
+* [The Linux Kernel Module Programming Guide](https://sysprog21.github.io/lkmpg/)
 ## GitHub
 * CyrIng / [XFreq](https://github.com/cyring/xfreq)
 * 0xAX / [linux-insides](https://github.com/0xAX/linux-insides)
