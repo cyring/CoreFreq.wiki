@@ -62,6 +62,9 @@ Thank you :)
 - [Ryzen 9 3950X](https://gist.github.com/cyring/3d038a537cfae0383602823a94136ab6)
 - [Ryzen 7 5800X](https://gist.github.com/cyring/74a361e6bd894de5bec039397d135521)
 
+### AMD Laptops
+- [Ryzen 3 5300U](https://gist.github.com/cyring/88a3e7863850836f5dc68f1718aeeff1)
+
 ### AMD Servers
 
 - [Opteron 6386 SE](https://gist.github.com/cyring/ad4d4a46bacdb814066eda0134957081)
