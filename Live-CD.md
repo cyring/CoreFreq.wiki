@@ -4,7 +4,7 @@
 # cdrecord dev=/dev/cdrom blank=fast
 # cdrecord dev=/dev/cdrom -overburn archlinux-corefreq.iso
 ```  
-* On Linux, copy the image to a flash disk:  
+* On **Linux**, copy the image to a flash disk:  
 ```
 # dd status=progress if=archlinux-corefreq.iso of=/dev/sdx
 # sync
@@ -14,7 +14,7 @@
   Make sure to not use one referring to the system and data disks.  
   `lsblk` lists information about all available block devices.  
 
-* On Windows, run [Rufus](https://rufus.ie) to easily prepare the boot medium from the downloaded _[CoreFreq](https://github.com/cyring/CoreFreq)_ ISO image
+* On **Windows**, run [Rufus](https://rufus.ie) to easily prepare the boot medium from the downloaded _[CoreFreq](https://github.com/cyring/CoreFreq)_ ISO image
 
 2. Reboot the computer from the CD-ROM, or the flash disk  
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step1.png "SysLinux")
