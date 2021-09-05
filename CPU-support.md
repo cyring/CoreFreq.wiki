@@ -48,6 +48,7 @@ Thank you :)
 - [Xeon E5-1607 v2](https://gist.github.com/cyring/4c1a1f895e53ece642a52c368bdbaf3b)
 - [Xeon E5-2660 v2](https://gist.github.com/cyring/7b1fcd9270ff94a8fdf1b8e970080295)
 - [Xeon E5-2660 v2](https://gist.github.com/cyring/ab4d38e96a59d48431f31c085394cd64)
+- [Xeon E5-2620 v3](https://gist.github.com/cyring/c29a477bbaef3d95ad50e5d2d4b34c65)
 
 ## AMD
 
