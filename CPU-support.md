@@ -65,6 +65,7 @@ Thank you :)
 
 ### AMD Laptops
 - [Ryzen 3 5300U](https://gist.github.com/cyring/88a3e7863850836f5dc68f1718aeeff1)
+- [Ryzen 7 4800H](https://gist.github.com/pmav99/ffcb27f728e72f73271e280c85e5d57f)
 
 ### AMD Servers
 
