@@ -32,8 +32,11 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 8th Generation Intel® Core™ Processor Families Datasheet – Volume 2 of 2 [Whiskey Lake]
   * 8th and 9th Generation Intel® Core™ Processor Families and Intel® Xeon® E Processor Family Datasheet – Volume 2 of 2 [Coffee Lake] [Coffee Lake Refresh]
   * 10th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Comet Lake]
+  * 11th Generation Intel® Core™ Processor Datasheet – Volume 2a of 2 [Tiger Lake]
+  * 11th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Rocket Lake]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
+  * Intel® Xeon® Processor Scalable Family Datasheet, Volume Two: Registers
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
   * Intel® Pentium® Processor N3500-series, J2850, J2900, and Intel® Celeron® Processor N2900-series, N2800-series, J1800-series, J1900, J1750 Datasheet
   * Intel Atom® Processor E3800 Product Family Datasheet
@@ -50,7 +53,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
   * Intel® 400 Series Chipset Family On-Package Platform Controller Hub Datasheet - Volume 1 of 2
   * Intel® 500 Series Chipset Family Platform Controller Hub (PCH)
-  * Intel® Virtualization Technology for Directed I/O - Architecture Specification
+
 ## AMD Developer Guides, Manuals & ISA Documents
 * [AMD Tech Docs](https://www.amd.com/en/support/tech-docs)
 * EPYC Resources - [Specs and Manuals](https://developer.amd.com/resources/epyc-resources/epyc-specifications)
@@ -75,6 +78,8 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * [Performance Analysis Guide](http://blog.cyring.free.fr/images/Documentation/performance_analysis_guide.pdf) for Intel® Core™ i7 Processor and Intel® Xeon™ 5500 processors
 * Advanced Configuration and Power Interface (ACPI) Specification
 * [DMTF](https://www.dmtf.org/standards/smbios) - System Management BIOS (SMBIOS) Reference Specification
+* Intel® Virtualization Technology for Directed I/O - Architecture Specification
+
 # White Paper
 * Intel® [Turbo Boost Technology](http://blog.cyring.free.fr/images/Documentation/Intel%20TurboBoostWhitePaper.pdf) in Intel® Core™ Microarchitecture (Nehalem) Based Processors
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
@@ -90,6 +95,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Winbond W83627EHF/EF W83627EHG/EG WINBOND LPC I/O
 * Nuvoton NCT6791D LPC I/O
 * Using the Intel® ICH Family Watchdog Timer (WDT)
+
 # Linux
 * [Understanding the Linux Kernel](https://lire.amazon.fr/kp/embed?asin=B0043D2E54&preview=newtab&linkCode=kpe&ref_=cm_sw_r_kb_dp_lBGAzbD9RRQ4Y), Third Edition
 * [Linux Device Drivers](https://lwn.net/Kernel/LDD3/), Third Edition
