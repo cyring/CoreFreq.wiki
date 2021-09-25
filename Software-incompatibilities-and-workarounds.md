@@ -57,7 +57,7 @@ shutdown -r now
 some MSR registers are not implemented thus ratios are unavailable.  
   * workaround  
 ```
-qemu-system-x86_64 -cpu max,hv-runtime
+qemu-system-x86_64 -enable-kvm -cpu max,hv-runtime
 ```
 
 ### perf  
