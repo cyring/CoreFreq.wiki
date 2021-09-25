@@ -56,7 +56,9 @@ shutdown -r now
     when running qemu with argument -cpu <model> , QEMU takes the leadership on the PMC counters;
 some MSR registers are not implemented thus ratios are unavailable.  
   * workaround  
-    none
+```
+qemu-system-x86_64 -cpu max,hv-runtime
+```
 
 ### perf  
   * symptoms  
