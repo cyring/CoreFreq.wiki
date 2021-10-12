@@ -74,3 +74,4 @@ Thank you :)
 
 - [Opteron 6386 SE](https://gist.github.com/cyring/ad4d4a46bacdb814066eda0134957081)
 - [EPYC 7451 24-Core](https://gist.github.com/cyring/41f61cfa1db0c01c17303d47a46b3df0)
+- [EPYC 7502P 32-Core](https://gist.github.com/fleers/a161e770b186c6410d229a38837d2685)
