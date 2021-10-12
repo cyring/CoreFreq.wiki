@@ -64,6 +64,7 @@ Thank you :)
 - [Threadripper 2950X](https://gist.github.com/cyring/bda0ba6213d668f66fe5e4778b0e28ad)
 - [Ryzen 5 3600X](https://gist.github.com/cyring/40c0a707238f96b207dcb2c028285aa2) 
 - [Ryzen 9 3950X](https://gist.github.com/cyring/3d038a537cfae0383602823a94136ab6)
+- [Threadripper 3970X](https://gist.github.com/cyring/3226c16f862266b0af974ae6767a38fb)
 - [Ryzen 7 5800X](https://gist.github.com/cyring/74a361e6bd894de5bec039397d135521)
 
 ### AMD Laptops
