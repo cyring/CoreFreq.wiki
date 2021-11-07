@@ -1,6 +1,9 @@
 ## _CoreFreq_ is incompatible with the below softwares.  
 (mostly due to processor registers usage conflicts)
 
+### VirtualBox
+`0x40000010` counter, aka [`HV_X64_MSR_VP_RUNTIME`](https://fossies.org/linux/qemu/docs/hyperv.txt), is no more available.
+
 ### nmi_watchdog  
   * symptoms  
     PMC fixed counters `CORE_PERF_FIXED_CTR1` and `CORE_PERF_FIXED_CTR2` usage conflict.  
