@@ -67,6 +67,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Processor Programming Reference (PPR) for AMD Family 19h
   * NUMA Topology for AMD EPYC™ Naples Family Processors
   * Socket SP3 Platform NUMA Topology for AMD Family 17h
+  * Advanced Platform Management Link (APML) Specification - [41918](https://developer.amd.com/wordpress/media/2012/10/419181.pdf)
   * AMD 3DNow! Technology Manual
 ### Motherboards
   * ASUS ROG Crosshair VIII Hero (WI-FI) [BIOS & FIRMWARE](https://www.asus.com/us/Motherboards/ROG-Crosshair-VIII-Hero-WI-FI/HelpDesk_BIOS/)
