@@ -25,13 +25,14 @@
 ![alt text](http://blog.cyring.free.fr/images/CoreFreq_LiveCD_Step5.png "CoreFreq")
 
 3. Screenshots 
-
-  See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) a sample of Processors tested with _[CoreFreq](https://github.com/cyring/CoreFreq)_  
+* See in the [CPU Support](https://github.com/cyring/CoreFreq/wiki/CPU-support) a sample of Processors tested with _[CoreFreq](https://github.com/cyring/CoreFreq)_  
 
 4. Packaging guidelines  
+* How to build the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
 
-  How to build the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
+5. Nightly build
+* The development version of _CoreFreq_ is available at [this](http://blog.cyring.free.fr/live/archlinux-corefreq-dev.iso) link
 
-5. Archives
+6. Archives
 * Version 1.87 (876 MB) at this [primary](http://blog.cyring.fr/live/archlinux-corefreq-187.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso) link
 * Version 1.86 (876 MB) at this [primary](http://blog.cyring.fr/live/archlinux-corefreq-186.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso) link
