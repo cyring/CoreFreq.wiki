@@ -1,4 +1,4 @@
-1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD (950 MB) from this [primary](http://blog.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
+1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD (950 MB) from this [primary](http://www.cyring.fr/live/archlinux-corefreq.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq.iso) link  
 * Next, [blank](https://wiki.archlinux.org/index.php/Optical_disc_drive#Erasing_CD-RW_and_DVD-RW) a CD and [burn](https://wiki.archlinux.org/index.php/Optical_disc_drive#Burning_an_ISO_image_to_CD.2C_DVD.2C_or_BD) the image onto it:  
 ```
 # cdrecord dev=/dev/cdrom blank=fast
@@ -31,8 +31,8 @@
 * How to build the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
 
 5. Nightly build
-* The development version of _CoreFreq_ is available at [this](http://blog.cyring.free.fr/live/archlinux-corefreq-dev.iso) link
+* The development version of _CoreFreq_ is available at [this](http://www.cyring.fr/live/archlinux-corefreq-dev.iso) link
 
 6. Archives
-* Version 1.87 (876 MB) at this [primary](http://blog.cyring.fr/live/archlinux-corefreq-187.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso) link
-* Version 1.86 (876 MB) at this [primary](http://blog.cyring.fr/live/archlinux-corefreq-186.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso) link
+* Version 1.87 (876 MB) at this [primary](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso) link
+* Version 1.86 (876 MB) at this [primary](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso) link
