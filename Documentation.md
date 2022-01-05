@@ -34,6 +34,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 10th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Comet Lake]
   * 11th Generation Intel® Core™ Processor Datasheet – Volume 2a of 2 [Tiger Lake]
   * 11th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Rocket Lake]
+  * 12th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Alder Lake]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Xeon® Processor Scalable Family Datasheet, Volume Two: Registers
