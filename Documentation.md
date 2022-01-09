@@ -6,6 +6,8 @@
   * Intel® Core™ Processors [Technical Resources](https://www.intel.com/content/www/us/en/products/docs/processors/core/core-technical-resources.html)  
   * Intel® Xeon® Processors [Technical Resources](https://www.intel.com/content/www/us/en/processors/xeon/xeon-technical-resources.html)  
   * Intel Atom® Processor [Technical Resources](https://www.intel.com/content/www/us/en/processors/atom/atom-technical-resources.html)  
+### Search
+* [Processor Specifications](https://ark.intel.com/content/www/us/en/ark.html#@Processors)
 ### Processor
   * Intel® Core™ i7-800 and i5-700 Desktop Processor Series Datasheet – Volume 2
   * Intel® Core™ i7-900 Desktop Processor Extreme Edition Series and Intel® Core™ i7-900 Desktop
@@ -60,6 +62,8 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * EPYC Resources - [Specs and Manuals](https://developer.amd.com/resources/epyc-resources/epyc-specifications)
 * AMD BIOS and Kernel Developer’s Guide (BKDG) [repository](http://developer.amd.com/resources/developer-guides-manuals)
 * AMD I/O Virtualization Technology (IOMMU) Specification
+### Search
+* [Processor Specifications](https://www.amd.com/en/products/specifications/processors)
 ### Processor
   * BIOS and Kernel Developer's Guide for AMD NPT Family 0Fh Processors
   * AMD64 Architecture Programmer’s Manual Volume 2: System Programming
