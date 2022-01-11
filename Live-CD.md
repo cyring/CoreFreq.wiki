@@ -34,5 +34,6 @@
 * The development version of _CoreFreq_ is available at [this](https://www.cyring.fr/live/archlinux-corefreq-dev.iso) link
 
 6. Archives
-* Version 1.87 (876 MB) at this [primary](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso) link
-* Version 1.86 (876 MB) at this [primary](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso) or [alternate](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso) link
+* Version 1.88 (949 MB) at this [link](http://blog.cyring.free.fr/live/archlinux-corefreq-188.iso)
+* Version 1.87 (876 MB) at this [link](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso)
+* Version 1.86 (876 MB) at this [link](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso)
