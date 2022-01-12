@@ -68,6 +68,7 @@ Thank you :)
 - [Ryzen 9 3950X](https://gist.github.com/cyring/3d038a537cfae0383602823a94136ab6)
 - [Threadripper 3960X](https://gist.github.com/cyring/131f2c549fd6c8a8274e4e9e6c15015a)
 - [Threadripper 3970X](https://gist.github.com/cyring/3226c16f862266b0af974ae6767a38fb)
+- [Ryzen 7 5700G](https://gist.github.com/cyring/587ed989d93fb458619711220b56e636)
 - [Ryzen 7 5800X](https://gist.github.com/cyring/74a361e6bd894de5bec039397d135521)
 
 ### AMD Laptops
