@@ -19,6 +19,7 @@ Thank you :)
 - [i5-10400](https://gist.github.com/cyring/a1a34cbc460ae2638fddba902565b3fa)
 - [i5-10600](https://gist.github.com/cyring/7942ec61db4186e7154deb046db3bb52)
 - [i5-11500](https://gist.github.com/cyring/534172d1b858ed79dd8c3ae610fc8d68)
+- [i9-11900](https://gist.github.com/cyring/df8fe3816d19ca17022cffaacce22b79)
 - [i9-11900K](https://gist.github.com/cyring/56109e20e5994f689a7ffa4f25523687)
 
 ### Intel Laptops
