@@ -44,6 +44,7 @@ Thank you :)
 
 ### Intel Servers
 
+- [Atom C2750](https://gist.github.com/cyring/e58a1d48b1130911402034ded9af9bc7)
 - [Xeon W3530](https://gist.github.com/cyring/ab59b664892bec6a20ca9965f8b8c989)
 - [Xeon W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5ac)
 - [Xeon EC5509 (2x)](https://gist.github.com/svmlegacy/06e9f396202519099aa2bf00067c4148)
