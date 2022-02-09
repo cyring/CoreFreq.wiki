@@ -85,6 +85,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Advanced Configuration and Power Interface (ACPI) Specification
 * [DMTF](https://www.dmtf.org/standards/smbios) - System Management BIOS (SMBIOS) Reference Specification
 * Intel® Virtualization Technology for Directed I/O - Architecture Specification
+* DFI DDR PHY Interface Specification
 
 # White Paper
 * Intel® [Turbo Boost Technology](http://blog.cyring.free.fr/images/Documentation/Intel%20TurboBoostWhitePaper.pdf) in Intel® Core™ Microarchitecture (Nehalem) Based Processors
