@@ -24,6 +24,7 @@ Thank you :)
 - [i9-11900](https://gist.github.com/cyring/df8fe3816d19ca17022cffaacce22b79)
 - [i9-11900K](https://gist.github.com/cyring/56109e20e5994f689a7ffa4f25523687)
 - [i5-12600K](https://gist.github.com/cyring/9b63442eb48810b35be895b9028ef8dd)
+- [i7-12700K](https://gist.github.com/cyring/ef3a34321b00ecfb6251b61a4290ee94)
 
 ### Intel Laptops
 
