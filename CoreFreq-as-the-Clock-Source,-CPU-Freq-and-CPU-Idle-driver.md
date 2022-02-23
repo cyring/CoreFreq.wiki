@@ -57,3 +57,32 @@ Governor                                                   [ corefreq-policy]
 CPU-Idle driver                                            [  corefreqk-idle]
   Idle Limit                                               <              C7>
 ```
+## Linux integration
+Once _CoreFreq_ fully registered, one can set various settings using the Linux common file operations
+### CPU-Freq & Governor
+```
+/sys/devices/system/cpu/cpufreq/
+	boost
+	policy0
+		affected_cpus     cpuinfo_transition_latency   scaling_governor
+		bios_limit        related_cpus                 scaling_max_freq
+		cpuinfo_cur_freq  scaling_available_governors  scaling_min_freq
+		cpuinfo_max_freq  scaling_cur_freq             scaling_setspeed
+		cpuinfo_min_freq  scaling_driver
+...
+	policy31
+```
+### CPU-Idle
+```
+/sys/devices/system/cpu/
+	cpu0/cpuidle/
+		state0
+		state1
+		state2
+		state3
+		state4
+		state5
+		state6
+...
+	cpu31/cpuidle/
+```
