@@ -92,6 +92,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
 * The Architecture of the Nehalem Processor and Nehalem-EP SMP Platforms
 # Technical Note
+* Micron [DDR5 SDRAM](https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr5/ddr5_sdram_core.pdf?rev=f76eb9631b674e66a2026c324a95cb67) Product Core Data Sheet
 * [JEDEC standard DDR4 module](https://en.wikipedia.org/wiki/DDR4_SDRAM#JEDEC_standard_DDR4_module)
 * Micron DDR4 Point-to-Point Design Guide
 * Micron [3-Dimensional Stack (3DS) DDR4 SDRAM](https://www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr4/16gb_32gb_x4_x8_3ds_ddr4_sdram.pdf)
