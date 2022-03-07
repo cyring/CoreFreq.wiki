@@ -56,7 +56,9 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
   * Intel® 400 Series Chipset Family On-Package Platform Controller Hub Datasheet - Volume 1 of 2
   * Intel® 500 Series Chipset Family Platform Controller Hub (PCH)
-
+  * Intel®
+ 600 Series Chipset Family
+ Platform Controller Hub
 ## AMD Developer Guides, Manuals & ISA Documents
 * [AMD Tech Docs](https://www.amd.com/en/support/tech-docs)
 * EPYC Resources - [Specs and Manuals](https://developer.amd.com/resources/epyc-resources/epyc-specifications)
