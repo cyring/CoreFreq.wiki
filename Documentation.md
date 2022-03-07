@@ -76,6 +76,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * AMD 3DNow! Technology Manual
 ### Motherboards
   * ASUS ROG Crosshair VIII Hero (WI-FI) [BIOS & FIRMWARE](https://www.asus.com/us/Motherboards/ROG-Crosshair-VIII-Hero-WI-FI/HelpDesk_BIOS/)
+  * Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers [Application Note](https://developer.amd.com/wp-content/resources/56745_0.80.pdf)
 # Specification
 * Intel® 64 Architecture [x2APIC Specification](http://blog.cyring.free.fr/images/Documentation/Intel%2064-architecture-x2apic-specification.pdf)
 * Intel® Microarchitecture Codename Nehalem Performance Monitoring Unit Programming Guide (Nehalem Core PMU)
