@@ -28,6 +28,8 @@ Thank you :)
 
 ### Intel Laptops
 
+- [Celeron N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
+- [Celeron N4100](https://gist.github.com/cyring/449e52598ab241f8d74470e403d14b8f)
 - [i7-640M](https://gist.github.com/svmlegacy/c7ee6ea07e67a6e2e065ec9525d3eb41)
 - [i7-720QM](https://gist.github.com/cyring/9d23099276e55d66a5738265fb41d70f)
 - [i7-740QM](https://gist.github.com/svmlegacy/5911e0c5d8d423f3dc4dc4fe9aa31ceb)
@@ -43,8 +45,6 @@ Thank you :)
 - [i5-L16G7](https://gist.github.com/svmlegacy/34fc928854efbd8b6d9da083307a757c)
 - [i7-10510U](https://gist.github.com/svmlegacy/7dcc6a95fad4b7989e3fb55bb8426bf4)
 - [i7-1165G7](https://gist.github.com/cyring/58bca23b99c942b2d0089b0f822b01a8)
-- [N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
-- [N4100](https://gist.github.com/cyring/449e52598ab241f8d74470e403d14b8f)
 
 ### Intel Servers
 
