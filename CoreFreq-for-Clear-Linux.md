@@ -29,7 +29,6 @@ sudo loadkeys fr
 sudo swupd bundle-add git
 git --version
 curl --version
-sudo swupd bundle-add os-clr-on-clr
 sudo swupd bundle-add kernel-native-dkms
 ```
 * Reboot with the installed Kernel and the KVM hardware acceleration enabled
