@@ -8,7 +8,7 @@
   * _Base is requiring `2.5` GB and Kernel bundle `29` GB_
 ```sh
 qemu-img create clearlinux.img 40G
-qemu-system-x86_64 -cpu EPYC-v3 -smp 4 -m 4096 -cdrom clear-33590-live-server.iso clearlinux.img
+qemu-system-x86_64 -cpu EPYC-v3 -smp 4 -m 4096 -cdrom clear-36010-live-server.iso clearlinux.img
 ```
 ## Boot
 * Run the Clear Linux installer ( `7'` )
@@ -24,7 +24,7 @@ clr-installer
 ```
 sudo loadkeys fr
 ```
-* Set up kernel development environment ( `63'` )
+* Set up kernel development environment ( `13'` )
 ```sh
 sudo swupd bundle-add git
 git --version
