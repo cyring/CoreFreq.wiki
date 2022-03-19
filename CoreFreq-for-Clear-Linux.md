@@ -35,6 +35,23 @@ sudo swupd bundle-add kernel-native-dkms
 ```sh
  qemu-system-x86_64 -cpu EPYC-v3 -smp 4 -m 4096 --enable-kvm clearlinux.img
 ```
+* [Build, install, and load an out-of-tree module](https://github.com/clearlinux/clear-linux-documentation/blob/master/source/guides/kernel/kernel-modules.rst#build-install-and-load-an-out-of-tree-module)
+```sh
+## as root
+mkdir -p /etc/kernel/cmdline.d
+$EDITOR /etc/kernel/cmdline.d/allow-unsigned-modules.conf
+```
+---
+```
+module.sig_unenforce
+```
+---
+```sh
+## as root
+clr-boot-manager update
+reboot
+```
+
 # CoreFreq installation
 ## Download and Build
 ```sh
