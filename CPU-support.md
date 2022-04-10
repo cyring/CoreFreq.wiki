@@ -9,6 +9,7 @@ Thank you :)
 
 - [Celeron G3900](https://gist.github.com/svmlegacy/a864e8fb0253aa0461e1dc16172e2560)
 - [Pentium J3710](https://gist.github.com/cyring/4d8dc7353beeed88936913fe2cceed44)
+- [Atom 330](https://gist.github.com/svmlegacy/9bd33c5b273e4310f20a3c6c2b288bfe)
 - [Atom E3826](https://gist.github.com/cyring/7120a20ac3b3267600c5df21cd35858f)
 - [i7-920](https://gist.github.com/cyring/339c1fddb47397d9c98b86523e3c7c97)
 - [i7-3770K](https://gist.github.com/cyring/6ed0f017ed196fd385934866ce47ce40)
