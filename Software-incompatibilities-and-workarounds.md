@@ -7,8 +7,10 @@
 ### nmi_watchdog  
   * symptoms  
     PMC fixed counters `CORE_PERF_FIXED_CTR1` and `CORE_PERF_FIXED_CTR2` usage conflict.  
-      * see [watchdog_hld.c](http://lxr.free-electrons.com/source/kernel/watchdog_hld.c#L142)  
-`int watchdog_nmi_enable(unsigned int cpu)`
+      * see [watchdog_hld.c](https://elixir.bootlin.com/linux/latest/source/kernel/watchdog_hld.c)  
+```c
+int watchdog_nmi_enable(unsigned int cpu)
+```
   * workaround: two solutions.
 1. In your kernel boot loader (SysLinux, Grub) add:
 ```
@@ -23,12 +25,23 @@ make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
 
 ### pmu_intel  
   * symptoms  
+
     PMC fixed counters `CORE_PERF_FIXED_CTR1` and `CORE_PERF_FIXED_CTR2` usage conflict.  
-    * see [pmu_intel.c](http://lxr.free-electrons.com/source/arch/x86/kvm/pmu_intel.c#L38)  
-`static void reprogram_fixed_counters(struct kvm_pmu *pmu, u64 data)`  
-    * see [core.c](http://lxr.free-electrons.com/source/arch/x86/events/intel/core.c#L1931)  
-`static void intel_pmu_nhm_workaround(void)`  
+
+  * see `pmu_intel.c`  
+
+```c
+static void reprogram_fixed_counters(struct kvm_pmu *pmu, u64 data)
+```  
+
+  * see `core.c`  
+
+```c
+static void intel_pmu_nhm_workaround(void)
+```  
+
   * workaround  
+
 ```
 make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
 ```
