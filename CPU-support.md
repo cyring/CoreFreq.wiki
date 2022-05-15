@@ -8,7 +8,6 @@ Thank you :)
 ### Intel Desktops
 
 - [Atom 330](https://gist.github.com/svmlegacy/9bd33c5b273e4310f20a3c6c2b288bfe)
-- [Atom N450](https://gist.github.com/svmlegacy/40aadac86c74968622a9e9a13127899e)
 - [Atom E3826](https://gist.github.com/cyring/7120a20ac3b3267600c5df21cd35858f)
 - [Pentium J3710](https://gist.github.com/cyring/4d8dc7353beeed88936913fe2cceed44)
 - [i7-920](https://gist.github.com/cyring/339c1fddb47397d9c98b86523e3c7c97)
@@ -31,6 +30,7 @@ Thank you :)
 
 ### Intel Laptops
 
+- [Atom N450](https://gist.github.com/svmlegacy/40aadac86c74968622a9e9a13127899e)
 - [Celeron N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
 - [Celeron N4100](https://gist.github.com/cyring/449e52598ab241f8d74470e403d14b8f)
 - [i7-640M](https://gist.github.com/svmlegacy/c7ee6ea07e67a6e2e065ec9525d3eb41)
