@@ -53,7 +53,8 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® X58 Express Chipset Datasheet
   * Intel® 3 Series Express Chipset Family Datasheet
   * Intel® 6 Series Chipset and Intel® C200 Series Chipset Datasheet
-  * Intel® 8 Series/C220 Series Chipset Family Platform Controller Hub (PCH) Datasheet
+  * Intel® 7 Series / C216 Chipset Family Platform Controller Hub (PCH)
+  * Intel® 8 Series / C220 Series Chipset Family Platform Controller Hub (PCH) Datasheet
   * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
   * Intel® 400 Series Chipset Family On-Package Platform Controller Hub Datasheet - Volume 1 of 2
   * Intel® 500 Series Chipset Family Platform Controller Hub (PCH)
