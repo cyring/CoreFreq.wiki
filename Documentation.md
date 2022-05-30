@@ -14,6 +14,7 @@
 Processor Series on 32-nm Process Datasheet, Volume 2
   * Intel® Core™ i5-600, i3-500 Desktop Processor Series and Intel® Pentium® Desktop Processor 6000 Series Datasheet – Volume 2
   * Intel® Xeon® Processor 3500 Series Datasheet, Volume 2 [Nehalem-WS1S]
+  * Intel® Xeon® Processor E5-1600/2400/2600/4600 (E5-Product Family) Product Families Datasheet - Volume Two
   * 2nd Generation Intel® Core™ Processor Family Desktop, Intel® Pentium® Processor Family Desktop, and Intel® Celeron® Processor Family Desktop Datasheet, Volumes 1 and 2
   * 2nd Generation Intel® Core™ Processor Family Mobile Datasheet – Volume 2
   * Desktop 3rd Generation Intel® CoreTM Processor Family, Desktop Intel® Pentium® Processor Family, and Desktop Intel® Celeron® Processor Family - Volumes 1 and 2
