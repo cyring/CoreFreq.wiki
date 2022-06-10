@@ -82,19 +82,27 @@ qemu-system-x86_64 -enable-kvm -cpu max,hv-runtime
   * workaround  
 ```
 make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
-```
-   _remark: this will only solve the UCC and URC counters, not INST counter_  
+```  
+   _remark: this will only solve the UCC and URC counters, not the INST counter_  
 
-## _CoreFreq_ changes:  
 
-### k10temp and Zenpower kernel modules
-  * **EDIT**: Unsolved  
-    _CoreFreq_ **can not share** the access to the **SMU registers** with any modules which make use of the Linux kernel function `amd_smn_read()` or directly to the SMU.  
+### `k10temp`, `edac`, and other `Zenpower` kernel modules
+  * symptoms  
+   AMD processors of Zen architecture will freeze after a while.  
+    _CoreFreq_ **can not share** the access to the **SMU registers** with any module that makes use of the Linux kernel function `amd_smn_read()`, like `k10temp`, or directly address the SMU.  
+    The same issue may happen with `amd64_edac` kernel module (ECC enabled in EPYC, Threadripper)  
+
+  * workaround  
+   Unload or blacklist those drivers before starting `corefreqk.ko`  
+
   _CoreFreq_ claims a **unique access** to the AMD Zen architecture for thermal sensors, voltages and so on.
 
+## Tracing issue
 ### Valgrind
+  * symptoms
 > lax-ioctls Reduce accuracy of ioctl checking.
 
+  * workaround
 ```
 valgrind --sim-hints=lax-ioctls -v corefreqd
 ```
