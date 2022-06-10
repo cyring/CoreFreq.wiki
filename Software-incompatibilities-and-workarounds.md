@@ -89,11 +89,13 @@ make MSR_CORE_PERF_UCC=MSR_IA32_APERF MSR_CORE_PERF_URC=MSR_IA32_MPERF
 ### `k10temp`, `edac`, and other `Zenpower` kernel modules
   * symptoms  
    AMD processors of Zen architecture will freeze after a while.  
-    _CoreFreq_ **can not share** the access to the **SMU registers** with any module that makes use of the Linux kernel function `amd_smn_read()`, like `k10temp`, or directly address the SMU.  
+
+    _CoreFreq_ **must not share** the **SMU registers** access with any module that makes use of the Linux kernel function [`amd_smn_read()`](https://elixir.bootlin.com/linux/latest/A/ident/amd_smn_read), like `k10temp`; or which directly addresses the SMU.  
     The same issue may happen with `amd64_edac` kernel module (ECC enabled in EPYC, Threadripper)  
 
   * workaround  
-   Unload or blacklist those drivers before starting `corefreqk.ko`  
+  1. avoid running a hardware monitoring tool, based on the Linux `hwmon`, in parallel of _CoreFreq_
+  2. unload or blacklist any SMU driver before starting `corefreqk.ko`  
 
   _CoreFreq_ claims a **unique access** to the AMD Zen architecture for thermal sensors, voltages and so on.
 
