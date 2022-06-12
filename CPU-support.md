@@ -64,6 +64,7 @@ Thank you :)
 - [Xeon E5-2660 v2](https://gist.github.com/cyring/7b1fcd9270ff94a8fdf1b8e970080295)
 - [Xeon E5-2660 v2](https://gist.github.com/cyring/ab4d38e96a59d48431f31c085394cd64)
 - [Xeon E5-2620 v3](https://gist.github.com/cyring/c29a477bbaef3d95ad50e5d2d4b34c65)
+- [Xeon E3-1270L v4](https://gist.github.com/svmlegacy/0ee61bf007c4ca2b3d7c90300cb9f99c#file-01-intel-xeon-e3-1270l-v4-sr2az)
 - [Xeon Gold 6126](https://gist.github.com/cyring/385d754ecf801b37afcfcf394ebda2fa)
 - [Xeon E-2246G](https://gist.github.com/cyring/155706cc6226a4447f8fde89c7d8748d)
 
