@@ -1,4 +1,4 @@
-1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD (804 MB) from this [link](https://www.cyring.fr/live/archlinux-corefreq.iso)  
+1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD (848 MB) from this [link](https://www.cyring.fr/live/archlinux-corefreq.iso)  
 * Verify against the [sha1sums.txt](https://www.cyring.fr/live/sha1sums.txt)  
 * Next, [blank](https://wiki.archlinux.org/index.php/Optical_disc_drive#Erasing_CD-RW_and_DVD-RW) a CD and [burn](https://wiki.archlinux.org/index.php/Optical_disc_drive#Burning_an_ISO_image_to_CD.2C_DVD.2C_or_BD) the image onto it:  
 ```
@@ -35,6 +35,7 @@
 * The development version of _CoreFreq_ is available at [this](https://www.cyring.fr/live/archlinux-corefreq-dev.iso) link
 
 6. Archives
+* Version 1.90 (804 MB) at this [link](https://www.cyring.fr/live/archlinux-corefreq-190.iso)  
 * Version 1.88 (949 MB) at this [link](http://blog.cyring.free.fr/live/archlinux-corefreq-188.iso)
 * Version 1.87 (876 MB) at this [link](http://blog.cyring.free.fr/live/archlinux-corefreq-187.iso)
 * Version 1.86 (876 MB) at this [link](http://blog.cyring.free.fr/live/archlinux-corefreq-186.iso)
