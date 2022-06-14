@@ -86,7 +86,7 @@ Thank you :)
 - [Threadripper 3970X](https://gist.github.com/cyring/3226c16f862266b0af974ae6767a38fb)
 - [Ryzen 7 5700G](https://gist.github.com/cyring/587ed989d93fb458619711220b56e636)
 - [Ryzen 7 5800X](https://gist.github.com/cyring/74a361e6bd894de5bec039397d135521)
-- [Ryzen 9 5950X](https://gist.github.com/vlhomme/1234)
+- [Ryzen 9 5950X](https://github.com/cyring/CoreFreq/wiki/Ryzen-9-5950X)
 
 ### AMD Laptops
 - [Ryzen 7 4800H](https://gist.github.com/pmav99/ffcb27f728e72f73271e280c85e5d57f)
