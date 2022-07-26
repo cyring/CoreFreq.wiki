@@ -90,6 +90,7 @@ Thank you :)
 - [Ryzen 9 5950X](https://github.com/cyring/CoreFreq/wiki/Ryzen-9-5950X)
 
 ### AMD Laptops
+- [Ryzen 3 3200U](https://gist.github.com/svmlegacy/bc6d1069586dc956a4d7ac3a0b0c6c7e)
 - [Ryzen 7 4800H](https://gist.github.com/pmav99/ffcb27f728e72f73271e280c85e5d57f)
 - [Ryzen 3 5300U](https://gist.github.com/cyring/88a3e7863850836f5dc68f1718aeeff1)
 - [Ryzen 7 5700U](https://gist.github.com/cyring/bfe7f08308d779df3b89c6f0851a372c)
