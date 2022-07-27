@@ -11,5 +11,5 @@ Intel Xeon [W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5
 * Fractal Define 7 TG grey case 
 * Celsius+ S36 Dynamic AIO WC
 * SeaSonic Focus GX-850 PSU
-* SAPPHIRE AMD RADEON RX 6700 GAMING OC 10GB GDDR6
+* SAPPHIRE AMD RADEON RX 6700 GAMING OC 10GB GDDR6 [Log](https://gist.github.com/cyring/308e5b03ce88add641c3b9145fe4a4b2)
 * [ArchLinux](https://www.archlinux.org)
