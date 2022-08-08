@@ -95,6 +95,7 @@ Thank you :)
 - [Ryzen 7 4800H](https://gist.github.com/pmav99/ffcb27f728e72f73271e280c85e5d57f)
 - [Ryzen 3 5300U](https://gist.github.com/cyring/88a3e7863850836f5dc68f1718aeeff1)
 - [Ryzen 7 5700U](https://gist.github.com/cyring/bfe7f08308d779df3b89c6f0851a372c)
+- [Ryzen 7 5800H](https://gist.github.com/cyring/c93ab792ee9165cfd287d9f71a62de0d)
 
 ### AMD Servers
 
