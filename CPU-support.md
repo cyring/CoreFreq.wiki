@@ -34,7 +34,7 @@ Thank you :)
 
 ### Intel Laptops
 
-- [Atom N450](https://gist.github.com/svmlegacy/40aadac86c74968622a9e9a13127899e)
+- [Atom N450](https://gist.github.com/svmlegacy/0222001398199ec1ad6f543e972cf4f1) ([previous](https://gist.github.com/svmlegacy/40aadac86c74968622a9e9a13127899e))
 - [Celeron N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
 - [Celeron N4100](https://gist.github.com/cyring/449e52598ab241f8d74470e403d14b8f)
 - [i7-640M](https://gist.github.com/svmlegacy/c7ee6ea07e67a6e2e065ec9525d3eb41)
