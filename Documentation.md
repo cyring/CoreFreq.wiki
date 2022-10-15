@@ -98,6 +98,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Intel® [Turbo Boost Technology](http://blog.cyring.free.fr/images/Documentation/Intel%20TurboBoostWhitePaper.pdf) in Intel® Core™ Microarchitecture (Nehalem) Based Processors
 * Using [the RDTSC Instruction for Performance Monitoring](http://blog.cyring.free.fr/images/Documentation/Using%20the%20RDTSC%20Instruction%20for%20Performance%20Monitoring.pdf)
 * The Architecture of the Nehalem Processor and Nehalem-EP SMP Platforms
+* AMD64 TECHNOLOGY [SPECULATIVE STORE BYPASS DISABLE](https://developer.amd.com/wp-content/resources/124441_AMD64_SpeculativeStoreBypassDisable_Whitepaper_final.pdf)
 # Technical Note
 * Micron [DDR5 SDRAM](https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr5/ddr5_sdram_core.pdf?rev=f76eb9631b674e66a2026c324a95cb67) Product Core Data Sheet
 * [JEDEC standard DDR4 module](https://en.wikipedia.org/wiki/DDR4_SDRAM#JEDEC_standard_DDR4_module)
