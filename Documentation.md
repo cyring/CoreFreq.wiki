@@ -115,6 +115,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * Nuvoton NCT6791D LPC I/O
 * Using the Intel® ICH Family Watchdog Timer (WDT)
 * [SECURITY ANALYSIS OF AMD PREDICTIVE STORE FORWARDING](https://www.amd.com/system/files/documents/security-analysis-predictive-store-forwarding.pdf)
+* [CPUID Enumeration and Architectural MSRs](https://www.intel.com/content/www/us/en/developer/articles/technical/software-security-guidance/technical-documentation/cpuid-enumeration-and-architectural-msrs.html)
 
 # Linux
 * [Understanding the Linux Kernel](https://lire.amazon.fr/kp/embed?asin=B0043D2E54&preview=newtab&linkCode=kpe&ref_=cm_sw_r_kb_dp_lBGAzbD9RRQ4Y), Third Edition
