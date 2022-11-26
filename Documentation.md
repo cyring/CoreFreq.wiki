@@ -103,6 +103,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * AMD64 TECHNOLOGY [SPECULATIVE STORE BYPASS DISABLE](https://developer.amd.com/wp-content/resources/124441_AMD64_SpeculativeStoreBypassDisable_Whitepaper_final.pdf)
 * AMD [SEV-SNP: Strengthening VM Isolation with Integrity Protection and More](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf)
 * AMD [RYZEN™ PRO 5000 SERIES MOBILE PROCESSOR SECURITY FEATURES](https://www.amd.com/system/files/documents/amd-security-white-paper.pdf)
+* AMD TECHNICAL GUIDANCE FOR MITIGATING BRANCHTYPE CONFUSION
 
 # Technical Note
 * Micron [DDR5 SDRAM](https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr5/ddr5_sdram_core.pdf?rev=f76eb9631b674e66a2026c324a95cb67) Product Core Data Sheet
