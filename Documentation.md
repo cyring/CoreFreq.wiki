@@ -42,6 +42,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 11th Generation Intel® Core™ Processor Datasheet – Volume 2a of 2 [Tiger Lake]
   * 11th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Rocket Lake]
   * 12th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Alder Lake]
+  * 13th Generation Intel® Core™ Processor Datasheet, Volume 2 of 2 [Raptor Lake]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Xeon® Processor Scalable Family Datasheet, Volume Two: Registers
@@ -49,6 +50,8 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® Pentium® Processor N3500-series, J2850, J2900, and Intel® Celeron® Processor N2900-series, N2800-series, J1800-series, J1900, J1750 Datasheet
   * Intel Atom® Processor E3800 Product Family Datasheet
   * Intel® Atom™ Processor N400 & N500 Series Datasheet– Volume 2
+  * Intel® Pentium® Silver and Intel® Celeron® Processors Datasheet Volume 1 of 2 [Gemini Lake]
+
 ### Chipset
   * Mobile Intel® 945 Express Chipset Family Datasheet
   * Intel® 955X Express Chipset Datasheet
@@ -63,9 +66,9 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® 100 Series Chipset Family Platform Controller Hub (PCH) Datasheet - Volume 2 of 2
   * Intel® 400 Series Chipset Family On-Package Platform Controller Hub Datasheet - Volume 1 of 2
   * Intel® 500 Series Chipset Family Platform Controller Hub (PCH)
-  * Intel®
- 600 Series Chipset Family
- Platform Controller Hub
+  * Intel® 600 Series Chipset Family Platform Controller Hub
+  * Intel® 700 Series Chipset Family Platform Controller Hub
+
 ## AMD Developer Guides, Manuals & ISA Documents
 * [AMD Tech Docs](https://www.amd.com/en/support/tech-docs)
 * EPYC Resources - [Specs and Manuals](https://developer.amd.com/resources/epyc-resources/epyc-specifications)
@@ -107,6 +110,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * AMD [SEV-SNP: Strengthening VM Isolation with Integrity Protection and More](https://www.amd.com/system/files/TechDocs/SEV-SNP-strengthening-vm-isolation-with-integrity-protection-and-more.pdf)
 * AMD [RYZEN™ PRO 5000 SERIES MOBILE PROCESSOR SECURITY FEATURES](https://www.amd.com/system/files/documents/amd-security-white-paper.pdf)
 * AMD TECHNICAL GUIDANCE FOR MITIGATING BRANCHTYPE CONFUSION
+* SMART Modular Technologies - Migration to DDR5 Memory Modules - White Paper M-WP009
 
 # Technical Note
 * Micron [DDR5 SDRAM](https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr5/ddr5_sdram_core.pdf?rev=f76eb9631b674e66a2026c324a95cb67) Product Core Data Sheet
