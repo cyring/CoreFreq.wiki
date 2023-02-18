@@ -38,6 +38,7 @@ Thank you :)
 
 - [Atom N450](https://gist.github.com/svmlegacy/0222001398199ec1ad6f543e972cf4f1) ([previous](https://gist.github.com/svmlegacy/40aadac86c74968622a9e9a13127899e))
 - [Celeron N2930](https://gist.github.com/cyring/fdb327ff03778ce1a54d5ac5584b3cb5)
+- [Celeron N3150](https://gist.github.com/cyring/0b3723f1ec7a7792645018531385a233)
 - [Pentium N3700](https://gist.github.com/svmlegacy/f82007b57e26724e0203d7286a9fb125)
 - [Celeron N4100](https://gist.github.com/cyring/449e52598ab241f8d74470e403d14b8f)
 - [Pentium N5000](https://gist.github.com/N0tACyb0rg/9d3c0b1e0e2cca062cdeeb748eb1d7ad)
