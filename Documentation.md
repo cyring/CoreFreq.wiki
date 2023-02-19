@@ -50,6 +50,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® Pentium® Processor N3500-series, J2850, J2900, and Intel® Celeron® Processor N2900-series, N2800-series, J1800-series, J1900, J1750 Datasheet
   * Intel Atom® Processor E3800 Product Family Datasheet
   * Intel® Atom™ Processor N400 & N500 Series Datasheet– Volume 2
+  * N-series Intel® Pentium® Processors and Intel® Celeron® Processors Datasheet – Volume 2
   * Intel® Pentium® Silver and Intel® Celeron® Processors Datasheet Volume 1 of 2 [Gemini Lake]
 
 ### Chipset
