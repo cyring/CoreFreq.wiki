@@ -32,4 +32,4 @@
 * How to build the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD ? check [this](http://corefreq.blogspot.com/2018/07/how-to-build-corefreq-live-cd.html) out.
 
 5. Nightly build
-* The development version of _CoreFreq_ is available at [this](https://www.cyring.fr/live/archlinux-corefreq-dev.iso) link
+* The development version of _CoreFreq_ is available from [this](https://www.cyring.fr/live/archlinux-corefreq-dev.iso) link
