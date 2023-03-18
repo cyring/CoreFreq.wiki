@@ -77,6 +77,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * AMD I/O Virtualization Technology (IOMMU) Specification
 ### Search
 * [Processor Specifications](https://www.amd.com/en/products/specifications/processors)
+* [Embedded Processor Specifications](https://www.amd.com/en/products/specifications/embedded)
 ### Processor
   * BIOS and Kernel Developer's Guide for AMD NPT Family 0Fh Processors
   * AMD64 Architecture Programmer’s Manual Volume 2: System Programming
