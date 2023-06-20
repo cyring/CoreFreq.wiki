@@ -103,6 +103,7 @@ Thank you :)
 - [Ryzen 9 7950X](https://gist.github.com/cyring/b48da82e6ccbce83d88f8e127beac743)
 
 ### AMD Laptops
+- [A8-7410](https://gist.github.com/cyring/15aac4f4ca89b1e0cdab7e8b869fc0e8)
 - [Ryzen 3 3200U](https://gist.github.com/svmlegacy/bc6d1069586dc956a4d7ac3a0b0c6c7e)
 - [Ryzen 7 4800H](https://gist.github.com/pmav99/ffcb27f728e72f73271e280c85e5d57f)
 - [Ryzen 3 5300U](https://gist.github.com/cyring/88a3e7863850836f5dc68f1718aeeff1)
