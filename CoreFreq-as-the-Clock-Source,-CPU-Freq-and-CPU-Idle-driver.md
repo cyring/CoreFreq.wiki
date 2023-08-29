@@ -33,7 +33,7 @@ insmod corefreqk.ko Register_ClockSource=1 Register_CPU_Freq=1 Register_Governor
 ## Control
 * Inform the Kernel to switch to the _CoreFreq_' clock-source
 ```
-echo "corefreq" > /sys/devices/system/clocksource/clocksource0/current_clocksource
+echo "corefreq_tsc" > /sys/devices/system/clocksource/clocksource0/current_clocksource
 ```
 * Start the Daemon and the Client
 ```
