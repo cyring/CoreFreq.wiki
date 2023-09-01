@@ -77,6 +77,7 @@ Thank you :)
 - [Xeon E3-1270L v4](https://gist.github.com/svmlegacy/0ee61bf007c4ca2b3d7c90300cb9f99c#file-01-intel-xeon-e3-1270l-v4-sr2az)
 - [Xeon CPU E3-1245 v5](https://gist.github.com/cyring/0b82452420d13c85fb8036a02c7acf34)
 - [Xeon Gold 6126](https://gist.github.com/cyring/385d754ecf801b37afcfcf394ebda2fa)
+- [Xeon E-2234](https://gist.github.com/cyring/9c97a4b784b66ce5eb1acd5b3462cd79)
 - [Xeon E-2246G](https://gist.github.com/cyring/155706cc6226a4447f8fde89c7d8748d)
 
 ## AMD
