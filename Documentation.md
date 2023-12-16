@@ -114,6 +114,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * AMD TECHNICAL GUIDANCE FOR MITIGATING BRANCHTYPE CONFUSION
 * SMART Modular Technologies - Migration to DDR5 Memory Modules - White Paper M-WP009
 * SYSTEMS AND METHODS FOR ADAPTIVE MULTIPATH PROBAILITY (AMP) PREFETCHER - Intel Patent [US20190138451A1](https://www.freepatentsonline.com/20190138451.pdf)
+* Hardware Prefetch Controls for Intel® Atom® Cores
 
 # Technical Note
 * Micron [DDR5 SDRAM](https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/dram/ddr5/ddr5_sdram_core.pdf?rev=f76eb9631b674e66a2026c324a95cb67) Product Core Data Sheet
