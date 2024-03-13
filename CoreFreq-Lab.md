@@ -13,3 +13,9 @@ Intel Xeon [W3690](https://gist.github.com/cyring/d90bf2ae2fe31cb3b7921891103ad5
 * SeaSonic Focus GX-850 PSU
 * SAPPHIRE AMD RADEON RX 6700 GAMING OC 10GB GDDR6 [Log](https://gist.github.com/cyring/308e5b03ce88add641c3b9145fe4a4b2)
 * [ArchLinux](https://www.archlinux.org)
+
+----
+
+[Orange Pi 5+](https://gist.github.com/cyring/af2f37312887654aa0318d1e7b546add)
+
+![image](https://github.com/cyring/CoreFreq/assets/11563789/dabf4215-4018-4e76-990a-f4ecf5d3ce20)
