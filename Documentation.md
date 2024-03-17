@@ -75,9 +75,12 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
 * EPYC Resources - [Specs and Manuals](https://developer.amd.com/resources/epyc-resources/epyc-specifications)
 * AMD BIOS and Kernel Developer’s Guide (BKDG) [repository](http://developer.amd.com/resources/developer-guides-manuals)
 * AMD I/O Virtualization Technology (IOMMU) Specification
+
 ### Search
 * [Processor Specifications](https://www.amd.com/en/products/specifications/processors)
+* [Processor Specifications (zh-cn)](https://www.amd.com/zh-hans/products/specifications/processors)
 * [Embedded Processor Specifications](https://www.amd.com/en/products/specifications/embedded)
+
 ### Processor
   * BIOS and Kernel Developer's Guide for AMD NPT Family 0Fh Processors
   * AMD64 Architecture Programmer’s Manual Volume 2: System Programming
