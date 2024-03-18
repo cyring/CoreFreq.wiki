@@ -130,6 +130,7 @@ Thank you :)
 - Dual [EPYC 7532 32-Core](https://gist.github.com/cyring/31090bde7ff0c276db08f4b4dd8d0915)
 - [EPYC 7V12](https://gist.github.com/cyring/84a0daca5f47821ffa4ecc959fa1df70) 
 - [EPYC 7713](https://gist.github.com/cyring/32df20caa4034cb74500d16507a9bbe1)
+- [EPYC 9274F](https://gist.github.com/cyring/427d90c133afd88bfc8bd69a05fc045d)
 
 ## AArch64
 
