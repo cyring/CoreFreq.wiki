@@ -1,4 +1,10 @@
-1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) Live CD ( 1.1 GB ) from this [link](https://www.cyring.fr/live/archlinux-corefreq.iso)  
+1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) from this [link](https://www.cyring.fr/live/archlinux-corefreq.iso)  
+* Prerequisites:
+  * Live CD: `1.1`GB
+  * RAM: `916`MB
+  * CPU: `1` x86_64
+  * Host: Bare-Metal, QEMU/KVM, VirtualBox
+
 * Verify against the [sha1sums.txt](https://www.cyring.fr/live/sha1sums.txt)  
 * Next, [blank](https://wiki.archlinux.org/index.php/Optical_disc_drive#Erasing_CD-RW_and_DVD-RW) a CD and [burn](https://wiki.archlinux.org/index.php/Optical_disc_drive#Burning_an_ISO_image_to_CD.2C_DVD.2C_or_BD) the image onto it:  
 ```
