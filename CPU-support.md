@@ -88,6 +88,7 @@ Thank you :)
 
 - [PRO A6-8570](https://gist.github.com/svmlegacy/07f7dac5485bf7a4569019d5ee1738fa)
 - [Athlon 200GE](https://gist.github.com/cyring/be67b21e3fd6ea14121352581c3adf4b)
+- [AMD Custom APU 0405](https://gist.github.com/cyring/d9385aed3a96ba458807073a5da15b92)
 - [Ryzen 7 1700X](https://gist.github.com/svmlegacy/bc927a032b1555458a597596b8195b13)
 - [Ryzen Threadripper 1900X](https://gist.github.com/svmlegacy/b73eb7fc4cdb77896df2314bd87fe886)
 - [Ryzen 3 2200G](https://gist.github.com/oneoa/f37ffb2ad8ea600e760043e5764a84e2)
@@ -108,7 +109,7 @@ Thank you :)
 - [Ryzen 7 5800X3D](https://gist.github.com/svmlegacy/c6a326616ed53e92e2227785f23858e2)
 - [Ryzen 9 5950X](https://gist.github.com/cyring/6dd60867778cc9ba5ff3d802060ea73a)
 - [Ryzen 9 7950X](https://gist.github.com/cyring/b48da82e6ccbce83d88f8e127beac743)
-- [AMD Custom APU 0405](https://gist.github.com/cyring/d9385aed3a96ba458807073a5da15b92)
+- [Ryzen 5 8600G](https://gist.github.com/cyring/36b8fab0f6f5e61d52aa9abe07c532a0)
 
 ### AMD Laptops
 - [A8-7410](https://gist.github.com/cyring/15aac4f4ca89b1e0cdab7e8b869fc0e8)
