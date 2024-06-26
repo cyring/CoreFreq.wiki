@@ -109,6 +109,7 @@ Thank you :)
 - [Ryzen 7 5800X](https://gist.github.com/cyring/74a361e6bd894de5bec039397d135521)
 - [Ryzen 7 5800X3D](https://gist.github.com/svmlegacy/c6a326616ed53e92e2227785f23858e2)
 - [Ryzen 9 5950X](https://gist.github.com/cyring/6dd60867778cc9ba5ff3d802060ea73a)
+- [Ryzen 9 7945HX](https://gist.github.com/cyring/64420413713a762c7bf4ef7647403464)
 - [Ryzen 9 7950X](https://gist.github.com/cyring/b48da82e6ccbce83d88f8e127beac743)
 - [Ryzen 5 8600G](https://gist.github.com/cyring/36b8fab0f6f5e61d52aa9abe07c532a0)
 
