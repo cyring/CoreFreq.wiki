@@ -34,6 +34,7 @@ Thank you :)
 - [i7-12700K](https://gist.github.com/cyring/ef3a34321b00ecfb6251b61a4290ee94)
 - [i9-12900K](https://gist.github.com/cyring/f15646816a47a04f8b8f9c3a4cada24c)
 - [i9-13900K](https://gist.github.com/cyring/d0ff0cdd89fc37b0ec2ed6037e218b79) 
+- [i7-14700K](https://gist.github.com/cyring/6f59063877b48738363bf0113ecda117)
 
 ### Intel Laptops
 
