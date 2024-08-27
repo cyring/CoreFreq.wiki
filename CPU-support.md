@@ -113,6 +113,7 @@ Thank you :)
 - [Ryzen 9 7945HX](https://gist.github.com/cyring/64420413713a762c7bf4ef7647403464)
 - [Ryzen 9 7950X](https://gist.github.com/cyring/b48da82e6ccbce83d88f8e127beac743)
 - [Ryzen 5 8600G](https://gist.github.com/cyring/36b8fab0f6f5e61d52aa9abe07c532a0)
+- [Ryzen 9 9950X](https://gist.github.com/cyring/1d43eef7dada2854f5fcdbe39ce0e5d8)
 
 ### AMD Laptops
 - [A8-7410](https://gist.github.com/cyring/15aac4f4ca89b1e0cdab7e8b869fc0e8)
