@@ -33,6 +33,7 @@ Thank you :)
 - [i5-12600K](https://gist.github.com/cyring/9b63442eb48810b35be895b9028ef8dd)
 - [i7-12700K](https://gist.github.com/cyring/ef3a34321b00ecfb6251b61a4290ee94)
 - [i9-12900K](https://gist.github.com/cyring/f15646816a47a04f8b8f9c3a4cada24c)
+- [i5-13500](https://gist.github.com/cyring/a0389e586ca16ec2bbe3b3d7efc695d4)
 - [i9-13900K](https://gist.github.com/cyring/d0ff0cdd89fc37b0ec2ed6037e218b79) 
 - [i7-14700K](https://gist.github.com/cyring/6f59063877b48738363bf0113ecda117)
 
