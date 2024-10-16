@@ -44,15 +44,19 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 12th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Alder Lake]
   * 13th Generation Intel® Core™ Processor Datasheet, Volume 2 of 2 [Raptor Lake]
   * Intel® Core™ Ultra Processor for U/H-series Platforms Datasheet [Meteor Lake]
+  * Intel® Core™ Ultra 200S Series Processors - Datasheet [Arrow Lake]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Xeon® Processor Scalable Family Datasheet, Volume Two: Registers
   * Intel® Core™2 Duo Processors and Intel® Core™2 Extreme Processors for Platforms Based on Mobile Intel® 965 Express Chipset Family Datasheet
   * Intel® Pentium® Processor N3500-series, J2850, J2900, and Intel® Celeron® Processor N2900-series, N2800-series, J1800-series, J1900, J1750 Datasheet
   * Intel Atom® Processor E3800 Product Family Datasheet
-  * Intel® Atom™ Processor N400 & N500 Series Datasheet– Volume 2
+  * Intel® Atom™ Processor N400 & N500 Series Datasheet - Volume 2
   * N-series Intel® Pentium® Processors and Intel® Celeron® Processors Datasheet – Volume 2
   * Intel® Pentium® Silver and Intel® Celeron® Processors Datasheet Volume 1 of 2 [Gemini Lake]
+  * Intel® Processor and Intel® Core™ i3 N-Series - Volumes 1 and 2
+  * Intel Atom® Processors x7000 Series, Intel® Processor N Series, & Intel® Core™ i3-N305 Processor for Network and Edge
+Applications - Datasheet Addendum
 
 ### Chipset
   * Mobile Intel® 945 Express Chipset Family Datasheet
