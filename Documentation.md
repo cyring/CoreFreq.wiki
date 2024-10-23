@@ -82,8 +82,8 @@ Applications - Datasheet Addendum
 * AMD I/O Virtualization Technology (IOMMU) Specification
 
 ### Search
-* [Processor Specifications](https://www.amd.com/en/products/specifications/processors)
-* [Processor Specifications (zh-cn)](https://www.amd.com/zh-hans/products/specifications/processors)
+* [Processor Specifications](https://www.amd.com/en/products/specifications/processors.html)
+* [Processor Specifications (zh-cn)](https://www.amd.com/zh-cn/products/specifications/processors.html)
 * [Embedded Processor Specifications](https://www.amd.com/en/products/specifications/embedded)
 
 ### Processor
