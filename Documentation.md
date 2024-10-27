@@ -43,6 +43,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 11th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Rocket Lake]
   * 12th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Alder Lake]
   * 13th Generation Intel® Core™ Processor Datasheet, Volume 2 of 2 [Raptor Lake]
+  * 13th Generation Intel®  Core™ and Intel®  Core™ 14th Generation Processors Datasheet, Volume 1 Rev.: 012
   * Intel® Core™ Ultra Processor for U/H-series Platforms Datasheet [Meteor Lake]
   * Intel® Core™ Ultra Processors (PS Series) Datasheet [Meteor Lake/M]
   * Intel® Core™ Ultra 200S Series Processors - Datasheet [Arrow Lake]
