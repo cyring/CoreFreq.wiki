@@ -46,6 +46,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * Intel® Core™ Ultra Processor for U/H-series Platforms Datasheet [Meteor Lake]
   * Intel® Core™ Ultra Processors (PS Series) Datasheet [Meteor Lake/M]
   * Intel® Core™ Ultra 200S Series Processors - Datasheet [Arrow Lake]
+  * Intel® Core™ Ultra 200V Series Processors Datasheet [Lunar Lake]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
   * Intel® Xeon® Processor Scalable Family Datasheet, Volume Two: Registers
