@@ -44,6 +44,7 @@ Mobile Intel® Celeron® Processor Family Datasheet, Volume 1
   * 12th Generation Intel® Core™ Processor Datasheet – Volume 2 of 2 [Alder Lake]
   * 13th Generation Intel® Core™ Processor Datasheet, Volume 2 of 2 [Raptor Lake]
   * Intel® Core™ Ultra Processor for U/H-series Platforms Datasheet [Meteor Lake]
+  * Intel® Core™ Ultra Processors (PS Series) Datasheet [Meteor Lake/M]
   * Intel® Core™ Ultra 200S Series Processors - Datasheet [Arrow Lake]
   * Intel® Xeon® Processor C5500/C3500 Series Datasheet - Volume 2
   * Intel® Xeon® Processor E3-1200 Family Datasheet, Volume 2
