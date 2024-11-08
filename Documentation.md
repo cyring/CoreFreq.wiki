@@ -87,7 +87,7 @@ Applications - Datasheet Addendum
 ### Search
 * [Processor Specifications](https://www.amd.com/en/products/specifications/processors.html)
 * [Processor Specifications (zh-cn)](https://www.amd.com/zh-cn/products/specifications/processors.html)
-* [Embedded Processor Specifications](https://www.amd.com/en/products/specifications/embedded)
+* Embedded Processor Specifications [Ryzen](https://www.amd.com/en/products/embedded/ryzen.html#specs) [EPYC](https://www.amd.com/en/products/embedded/epyc.html#specs)
 
 ### Processor
   * BIOS and Kernel Developer's Guide for AMD NPT Family 0Fh Processors
