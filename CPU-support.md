@@ -37,6 +37,7 @@ Thank you :)
 - [i9-13900K](https://gist.github.com/cyring/d0ff0cdd89fc37b0ec2ed6037e218b79) 
 - [i7-14700K](https://gist.github.com/cyring/6f59063877b48738363bf0113ecda117)
 - [i9-14900K](https://gist.github.com/cyring/bcb3a8a29f3e165ab0c58c91296ca206)
+- [Core Ultra 7 265K](https://gist.github.com/cyring/674f7b074da3e6c93f785e37d093dd42)
 
 ### Intel Laptops
 
