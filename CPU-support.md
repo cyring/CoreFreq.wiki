@@ -120,6 +120,7 @@ Thank you :)
 - [Ryzen 5 8600G](https://gist.github.com/cyring/36b8fab0f6f5e61d52aa9abe07c532a0)
 - [Ryzen 7 9800X3D](https://gist.github.com/cyring/dd2d411fede3d18eb3bef4af1527c4d5)
 - [Ryzen 9 9950X](https://gist.github.com/cyring/1d43eef7dada2854f5fcdbe39ce0e5d8)
+- [Ryzen 9 9950X3D](https://gist.github.com/morten71/0aad8fdb9c361a2d0428f9666fc0fb58)
 
 ### AMD Laptops
 - [A8-7410](https://gist.github.com/cyring/15aac4f4ca89b1e0cdab7e8b869fc0e8)
