@@ -13,7 +13,7 @@ nmi_watchdog=0 modprobe.blacklist=i5500_temp,coretemp,intel_idle,intel_cstate,in
 ## AMD
 * Prerequisites
 ```
-modprobe.blacklist=acpi_cpufreq idle=halt tsc=unstable
+modprobe.blacklist=acpi_cpufreq amd_pstate=disable idle=halt tsc=unstable
 ```
 * Recommended
 ```
