@@ -145,6 +145,7 @@ Thank you :)
 - [EPYC 7V12](https://gist.github.com/cyring/84a0daca5f47821ffa4ecc959fa1df70) 
 - [EPYC 7713](https://gist.github.com/cyring/32df20caa4034cb74500d16507a9bbe1)
 - [EPYC 9274F](https://gist.github.com/cyring/427d90c133afd88bfc8bd69a05fc045d)
+- Dual [EPYC/Genoa 64-Core](https://gist.github.com/cyring/be16dadbe354f096e50c2320bde0be66)
 - Dual [EPYC 9654 96-Core](https://gist.github.com/cyring/ed703542c7a95d9301d759113b692e8e)
 
 ## AArch64
