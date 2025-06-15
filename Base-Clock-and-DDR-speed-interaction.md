@@ -10,7 +10,7 @@ A.: The reason is that the specified speed is weighted by the estimated base clo
 
 * Now I'm slightly raising the BCLK from `100 MHz` to **`100.8750 MHz`**
 
-  As shown in the below screenshot, you observe an overclocking of the Target CPU speed but also a Memory frequency increased to `3631 MHz`
+  As shown in the below screenshot, you observe an overclocking of the Target CPU speed but also a Memory frequency increased to `3631 MT/s`
 
 ![BIOS_BCLK_100_875MHz](https://github.com/user-attachments/assets/ca982e33-c2ce-4f92-a44b-071ebacaa13c)
 
