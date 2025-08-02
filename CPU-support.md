@@ -134,6 +134,7 @@ Thank you :)
 - [Ryzen 7 PRO 5875U](https://gist.github.com/cyring/19ff03a1e1cf66a0eebcbe93677d92f6)
 - [Ryzen 5 6600H](https://gist.github.com/cyring/bf56d2db34247fd249036d519b32de28)
 - [Ryzen 7 PRO 8840HS](https://gist.github.com/cyring/8d2caa132674fbab321d7aa7b9003abc)
+- [RYZEN AI MAX+ 395](https://gist.github.com/cyring/e9d5b9f4a655ea70c4c5b2586bdd9759)
 
 ### AMD Servers
 
