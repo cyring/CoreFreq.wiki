@@ -88,6 +88,7 @@ Thank you :)
 - [Xeon Gold 6126](https://gist.github.com/cyring/385d754ecf801b37afcfcf394ebda2fa)
 - [Xeon E-2234](https://gist.github.com/cyring/9c97a4b784b66ce5eb1acd5b3462cd79)
 - [Xeon E-2246G](https://gist.github.com/cyring/155706cc6226a4447f8fde89c7d8748d)
+- [Xeon Silver 4410Y](https://gist.github.com/cyring/14ab7ca374e6f334c6244a9d5ed178d5)
 
 ## AMD
 
