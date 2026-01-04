@@ -65,6 +65,7 @@ Thank you :)
 - [i7-10510U](https://gist.github.com/svmlegacy/7dcc6a95fad4b7989e3fb55bb8426bf4)
 - [i7-1165G7](https://gist.github.com/cyring/58bca23b99c942b2d0089b0f822b01a8)
 - [i7-12700H](https://gist.github.com/cyring/cf6f2f21c30763dc97e88b8b3d118d7f)
+- [i7-1280P](https://gist.github.com/cyring/1c0539d6638da7ddc218f18bdb16ca05)
 - [Intel N150](https://gist.github.com/cyring/039a3a861c1e235db677cf1f83f39b78)
 
 ### Intel Servers
