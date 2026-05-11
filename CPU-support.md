@@ -157,6 +157,7 @@ Thank you :)
 - [EPYC 9274F](https://gist.github.com/cyring/427d90c133afd88bfc8bd69a05fc045d)
 - Dual [EPYC/Genoa 64-Core](https://gist.github.com/cyring/be16dadbe354f096e50c2320bde0be66)
 - Dual [EPYC 9654 96-Core](https://gist.github.com/cyring/ed703542c7a95d9301d759113b692e8e)
+- [EPYC/Turin 64-Core](https://gist.github.com/cyring/4bf7d2459113cd61e40827de450fb48e)
 
 ## AArch64
 
