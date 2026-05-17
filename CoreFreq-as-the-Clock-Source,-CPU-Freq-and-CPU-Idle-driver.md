@@ -19,6 +19,16 @@ modprobe.blacklist=acpi_cpufreq amd_pstate=disable idle=halt tsc=unstable
 ```
 nmi_watchdog=0 modprobe.blacklist=k10temp,acpi_cpufreq,rapl,intel_rapl_msr,intel_rapl_common,sp5100_tco,wmi,eeepc_wmi,asus_wmi idle=halt amd_pstate=disable tsc=unstable nowatchdog
 ```
+## Linux kernel version **7**
+> [!WARNING]
+> Linux kernel version **7.x** registers `acpi_idle` through `acpi_processor_driver_init()`.
+>
+> Add the following kernel command line parameter:
+
+```
+initcall_blacklist=acpi_processor_driver_init
+```
+
 # TSC built-in (_no more necessary_)
 ```
 make DELAY_TSC=1 clean all
