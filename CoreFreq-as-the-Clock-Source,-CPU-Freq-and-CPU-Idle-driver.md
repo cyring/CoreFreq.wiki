@@ -21,13 +21,19 @@ nmi_watchdog=0 modprobe.blacklist=k10temp,acpi_cpufreq,rapl,intel_rapl_msr,intel
 ```
 ## Linux kernel version **7**
 > [!WARNING]
-> Linux kernel version **7.x** registers `acpi_idle` through `acpi_processor_driver_init()`.
+> Linux kernel version **7.x** registers `acpi_idle` through `acpi_processor_driver_init()`, which may prevent _CoreFreq_ from registering its own CPU-Idle driver.
 >
-> Add the following kernel command line parameter:
-
-```
-initcall_blacklist=acpi_processor_driver_init
-```
+> First attempt with the following kernel command line parameter:
+>
+> ```text
+> processor.nocst
+> ```
+>
+> If `acpi_idle` is still registered, disable the ACPI processor driver initcall. Note that this also disables the kernel ACPI/CPPC firmware implementation:
+>
+> ```text
+> initcall_blacklist=acpi_processor_driver_init
+> ```
 
 # TSC built-in (_no more necessary_)
 ```
