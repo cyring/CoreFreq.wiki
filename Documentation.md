@@ -1,8 +1,7 @@
 # Online
 ## Intel® 64 and IA-32 Architectures Software Developer Manuals
   * Intel® 64 and IA-32 architectures software developer's manuals (SDM) [repository](https://software.intel.com/en-us/articles/intel-sdm)  
-  * Intel® Architecture Instruction Set Extensions and Future Features Programming Reference - [May 2021
-319433-044](https://software.intel.com/sites/default/files/managed/c5/15/architecture-instruction-set-extensions-programming-reference.pdf)  
+  * Intel® Architecture Instruction Set Extensions and Future Features Programming Reference - March 2026 319433-061  
   * Intel® Advanced Performance Extensions (Intel® APX)
   * Intel® Core™ Processors [Technical Resources](https://www.intel.com/content/www/us/en/products/docs/processors/core/core-technical-resources.html)  
   * Intel® Xeon® Processors [Technical Resources](https://www.intel.com/content/www/us/en/processors/xeon/xeon-technical-resources.html)  
