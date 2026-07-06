@@ -165,3 +165,7 @@ Thank you :)
 ### Rockchip
 
 - [RK3588](https://gist.github.com/cyring/50b6c283631208aac093510eb529689d)
+
+### NVIDIA
+
+- [DGX Spark](https://gist.github.com/cyring/dff37a10720945aca2544b7ff76a679a)
