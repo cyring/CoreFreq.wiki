@@ -1,7 +1,7 @@
 1. Download the [CoreFreq](https://github.com/cyring/CoreFreq) from this [link](https://www.cyring.fr/live/archlinux-corefreq.iso)  
 * Prerequisites:
   * Live CD: `1.6`GB
-  * RAM: `916`MB
+  * RAM: `872`MB
   * CPU: `1` x86_64
   * Host: Bare-Metal, QEMU/KVM, VirtualBox
 
